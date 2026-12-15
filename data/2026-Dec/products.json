@@ -1,0 +1,2456 @@
+{
+ "CVE-2026-139934": [
+  {
+   "product": "Azure API Management (APIM)",
+   "productFamily": "Azure",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": []
+  }
+ ],
+ "CVE-2026-142748": [
+  {
+   "product": "Microsoft .NET Framework 3.5 AND 4.8",
+   "productFamily": "Developer Tools",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5137287",
+     "fixedBuildNumber": "2.0.50727.9192 AND 4.8.4813.0",
+     "rebootRequired": "Maybe"
+    }
+   ]
+  },
+  {
+   "product": "Microsoft .NET Framework 3.5 AND 4.8.1",
+   "productFamily": "Developer Tools",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5137299",
+     "fixedBuildNumber": "2.0.50727.9192 AND 4.8.10011.0",
+     "rebootRequired": "Maybe"
+    }
+   ]
+  },
+  {
+   "product": "Microsoft .NET Framework 4.8.1",
+   "productFamily": "Developer Tools",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5137297",
+     "fixedBuildNumber": "4.8.9366.0",
+     "rebootRequired": "Maybe"
+    }
+   ]
+  },
+  {
+   "product": "Microsoft .NET Framework 3.5 AND 4.8.1",
+   "productFamily": "Developer Tools",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5137282",
+     "fixedBuildNumber": "2.0.50727.9192 AND 4.8.9366.0",
+     "rebootRequired": "Maybe"
+    }
+   ]
+  },
+  {
+   "product": "Microsoft .NET Framework 4.8",
+   "productFamily": "Developer Tools",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5137295",
+     "fixedBuildNumber": "4.8.4813.0",
+     "rebootRequired": "Maybe"
+    }
+   ]
+  },
+  {
+   "product": "Microsoft .NET Framework 3.5 AND 4.8.1",
+   "productFamily": "Developer Tools",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5137282",
+     "fixedBuildNumber": "2.0.50727.9192 AND 4.8.9366.0",
+     "rebootRequired": "Maybe"
+    }
+   ]
+  },
+  {
+   "product": "Microsoft .NET Framework 3.5 AND 4.8.1",
+   "productFamily": "Developer Tools",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5137282",
+     "fixedBuildNumber": "2.0.50727.9192 AND 4.8.9366.0",
+     "rebootRequired": "Maybe"
+    }
+   ]
+  },
+  {
+   "product": "Microsoft .NET Framework 4.8",
+   "productFamily": "Developer Tools",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5137295",
+     "fixedBuildNumber": "4.8.4813.0",
+     "rebootRequired": "Maybe"
+    }
+   ]
+  },
+  {
+   "product": "Microsoft .NET Framework 3.5 AND 4.8.1",
+   "productFamily": "Developer Tools",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5137284",
+     "fixedBuildNumber": "2.0.50727.9192 AND 4.8.9366.0",
+     "rebootRequired": "Maybe"
+    }
+   ]
+  },
+  {
+   "product": "Microsoft .NET Framework 3.5 AND 4.8",
+   "productFamily": "Developer Tools",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5137288",
+     "fixedBuildNumber": "2.0.50727.9192 AND 4.8.4813.0",
+     "rebootRequired": "Maybe"
+    }
+   ]
+  },
+  {
+   "product": "Microsoft .NET Framework 3.5 AND 4.7.2",
+   "productFamily": "Developer Tools",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5137290",
+     "fixedBuildNumber": "2.0.50727.9077 AND 4.7.4152.0",
+     "rebootRequired": "Maybe"
+    }
+   ]
+  },
+  {
+   "product": "Microsoft .NET Framework 3.5 AND 4.8.1",
+   "productFamily": "Developer Tools",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5137285",
+     "fixedBuildNumber": "2.0.50727.9192 AND 4.8.9366.0",
+     "rebootRequired": "Maybe"
+    }
+   ]
+  },
+  {
+   "product": "Microsoft .NET Framework 3.5 AND 4.8.1",
+   "productFamily": "Developer Tools",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5137285",
+     "fixedBuildNumber": "2.0.50727.9192 AND 4.8.9366.0",
+     "rebootRequired": "Maybe"
+    }
+   ]
+  },
+  {
+   "product": "Microsoft .NET Framework 3.5 AND 4.8",
+   "productFamily": "Developer Tools",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5137289",
+     "fixedBuildNumber": "2.0.50727.9077 AND 4.8.4813.0",
+     "rebootRequired": "Maybe"
+    }
+   ]
+  },
+  {
+   "product": "Microsoft .NET Framework 3.5 AND 4.8",
+   "productFamily": "Developer Tools",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5137288",
+     "fixedBuildNumber": "2.0.50727.9192 AND 4.8.4813.0",
+     "rebootRequired": "Maybe"
+    }
+   ]
+  },
+  {
+   "product": "Microsoft .NET Framework 3.5 AND 4.6.2/4.7/4.7.1/4.7.2",
+   "productFamily": "Developer Tools",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5134786",
+     "fixedBuildNumber": "2.0.50727.8990 AND 4.7.4152.0",
+     "rebootRequired": "Maybe"
+    }
+   ]
+  },
+  {
+   "product": "Microsoft .NET Framework 3.5 AND 4.8",
+   "productFamily": "Developer Tools",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5137289",
+     "fixedBuildNumber": "2.0.50727.9077 AND 4.8.4813.0",
+     "rebootRequired": "Maybe"
+    }
+   ]
+  },
+  {
+   "product": "Microsoft .NET Framework 3.5 AND 4.6.2/4.7/4.7.1/4.7.2",
+   "productFamily": "Developer Tools",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5134786",
+     "fixedBuildNumber": "2.0.50727.8990 AND 4.7.4152.0",
+     "rebootRequired": "Maybe"
+    }
+   ]
+  },
+  {
+   "product": "Microsoft .NET Framework 3.5 AND 4.6.2/4.7/4.7.1/4.7.2",
+   "productFamily": "Developer Tools",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5137290",
+     "fixedBuildNumber": "2.0.50727.9077 AND 4.7.4152.0",
+     "rebootRequired": "Maybe"
+    }
+   ]
+  },
+  {
+   "product": "Microsoft .NET Framework 3.5",
+   "productFamily": "Developer Tools",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5138063",
+     "fixedBuildNumber": "2.0.50727.9192",
+     "rebootRequired": "Maybe"
+    }
+   ]
+  }
+ ],
+ "CVE-2026-145693": [
+  {
+   "product": "Microsoft Exchange Server Subscription Edition RTM",
+   "productFamily": "Server Software",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": []
+  }
+ ],
+ "CVE-2026-105519": [
+  {
+   "product": "Microsoft Visual Studio 2026 version 18.13",
+   "productFamily": "Developer Tools",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "Release Notes",
+     "fixedBuildNumber": "18.13.1",
+     "rebootRequired": null
+    }
+   ]
+  },
+  {
+   "product": "Microsoft Visual Studio 2026 version 18.11",
+   "productFamily": "Developer Tools",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "Release Notes",
+     "fixedBuildNumber": "18.11.6",
+     "rebootRequired": null
+    }
+   ]
+  },
+  {
+   "product": "Microsoft Visual Studio 2022 version 17.14",
+   "productFamily": "Developer Tools",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "Release Notes",
+     "fixedBuildNumber": "17.14.47",
+     "rebootRequired": null
+    }
+   ]
+  },
+  {
+   "product": "Microsoft Visual Studio 2017 version 15.9",
+   "productFamily": "Developer Tools",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "Release Notes",
+     "fixedBuildNumber": "15.9.87",
+     "rebootRequired": null
+    }
+   ]
+  },
+  {
+   "product": "Microsoft Visual Studio 2019 version 16.11",
+   "productFamily": "Developer Tools",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "Release Notes",
+     "fixedBuildNumber": "16.11.65",
+     "rebootRequired": null
+    }
+   ]
+  },
+  {
+   "product": "Windows Server 2025",
+   "productFamily": "Windows",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5143580",
+     "fixedBuildNumber": "10.0.26100.34034",
+     "rebootRequired": "Yes"
+    },
+    {
+     "articleName": "5143588",
+     "fixedBuildNumber": "10.0.26100.33922",
+     "rebootRequired": "No"
+    }
+   ]
+  },
+  {
+   "product": "Windows Server 2022 (Server Core installation)",
+   "productFamily": "Windows",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5143584",
+     "fixedBuildNumber": "10.0.20348.6019",
+     "rebootRequired": "Yes"
+    }
+   ]
+  },
+  {
+   "product": "Windows Server 2025 (Server Core installation)",
+   "productFamily": "Windows",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5143580",
+     "fixedBuildNumber": "10.0.26100.34034",
+     "rebootRequired": "Yes"
+    },
+    {
+     "articleName": "5143588",
+     "fixedBuildNumber": "10.0.26100.33922",
+     "rebootRequired": "No"
+    }
+   ]
+  },
+  {
+   "product": "Windows Server 2022",
+   "productFamily": "Windows",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5143584",
+     "fixedBuildNumber": "10.0.20348.6019",
+     "rebootRequired": "Yes"
+    }
+   ]
+  },
+  {
+   "product": "Windows Server 2016 (Server Core installation)",
+   "productFamily": "ESU",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5143581",
+     "fixedBuildNumber": "10.0.14393.9784",
+     "rebootRequired": "Yes"
+    }
+   ]
+  },
+  {
+   "product": "Windows Server 2019 (Server Core installation)",
+   "productFamily": "Windows",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5143582",
+     "fixedBuildNumber": "10.0.17763.9625",
+     "rebootRequired": "Yes"
+    }
+   ]
+  },
+  {
+   "product": "Windows Server 2019",
+   "productFamily": "Windows",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5143582",
+     "fixedBuildNumber": "10.0.17763.9625",
+     "rebootRequired": "Yes"
+    }
+   ]
+  },
+  {
+   "product": "Windows 11 Version 26H2 for x64-based Systems",
+   "productFamily": "Windows",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5143579",
+     "fixedBuildNumber": "10.0.26300.10251",
+     "rebootRequired": "Yes"
+    },
+    {
+     "articleName": "5143587",
+     "fixedBuildNumber": "10.0.26300.10187",
+     "rebootRequired": "No"
+    }
+   ]
+  },
+  {
+   "product": "Windows 11 Version 26H2 for ARM64-based Systems",
+   "productFamily": "Windows",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5143579",
+     "fixedBuildNumber": "10.0.26300.10251",
+     "rebootRequired": "Yes"
+    },
+    {
+     "articleName": "5143587",
+     "fixedBuildNumber": "10.0.26300.10187",
+     "rebootRequired": "No"
+    }
+   ]
+  },
+  {
+   "product": "Windows 11 version 26H1 for x64-based Systems",
+   "productFamily": "Windows",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5143578",
+     "fixedBuildNumber": "10.0.28000.3782",
+     "rebootRequired": "Yes"
+    }
+   ]
+  },
+  {
+   "product": "Windows Server 2016",
+   "productFamily": "ESU",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5143581",
+     "fixedBuildNumber": "10.0.14393.9784",
+     "rebootRequired": "Yes"
+    }
+   ]
+  },
+  {
+   "product": "Windows 11 Version 25H2 for ARM64-based Systems",
+   "productFamily": "Windows",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5143579",
+     "fixedBuildNumber": "10.0.26200.10251",
+     "rebootRequired": "Yes"
+    },
+    {
+     "articleName": "5143587",
+     "fixedBuildNumber": "10.0.26200.10187",
+     "rebootRequired": "No"
+    }
+   ]
+  },
+  {
+   "product": "Windows 11 Version 25H2 for x64-based Systems",
+   "productFamily": "Windows",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5143579",
+     "fixedBuildNumber": "10.0.26200.10251",
+     "rebootRequired": "Yes"
+    },
+    {
+     "articleName": "5143587",
+     "fixedBuildNumber": "10.0.26200.10187",
+     "rebootRequired": "No"
+    }
+   ]
+  },
+  {
+   "product": "Windows 11 Version 26H1 for ARM64-based Systems",
+   "productFamily": "Windows",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5143578",
+     "fixedBuildNumber": "10.0.28000.3782",
+     "rebootRequired": "Yes"
+    }
+   ]
+  },
+  {
+   "product": "Windows 11 Version 24H2 for x64-based Systems",
+   "productFamily": "Windows",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5143579",
+     "fixedBuildNumber": "10.0.26100.10251",
+     "rebootRequired": "Yes"
+    },
+    {
+     "articleName": "5143587",
+     "fixedBuildNumber": "10.0.26100.10187",
+     "rebootRequired": "No"
+    }
+   ]
+  },
+  {
+   "product": "Windows 10 Version 22H2 for x64-based Systems",
+   "productFamily": "ESU",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5143583",
+     "fixedBuildNumber": "10.0.19045.7943",
+     "rebootRequired": "Yes"
+    }
+   ]
+  },
+  {
+   "product": "Windows 11 Version 24H2 for ARM64-based Systems",
+   "productFamily": "Windows",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5143579",
+     "fixedBuildNumber": "10.0.26100.10251",
+     "rebootRequired": "Yes"
+    },
+    {
+     "articleName": "5143587",
+     "fixedBuildNumber": "10.0.26100.10187",
+     "rebootRequired": "No"
+    }
+   ]
+  },
+  {
+   "product": "Windows 10 Version 22H2 for ARM64-based Systems",
+   "productFamily": "ESU",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5143583",
+     "fixedBuildNumber": "10.0.19045.7943",
+     "rebootRequired": "Yes"
+    }
+   ]
+  },
+  {
+   "product": "Windows 10 Version 22H2 for 32-bit Systems",
+   "productFamily": "ESU",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5143583",
+     "fixedBuildNumber": "10.0.19045.7943",
+     "rebootRequired": "Yes"
+    }
+   ]
+  },
+  {
+   "product": "Windows 10 Version 21H2 for ARM64-based Systems",
+   "productFamily": "Windows",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5143583",
+     "fixedBuildNumber": "10.0.19044.7943",
+     "rebootRequired": "Yes"
+    }
+   ]
+  },
+  {
+   "product": "Windows 10 Version 21H2 for x64-based Systems",
+   "productFamily": "Windows",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5143583",
+     "fixedBuildNumber": "10.0.19044.7943",
+     "rebootRequired": "Yes"
+    }
+   ]
+  },
+  {
+   "product": "Windows 10 Version 1607 for x64-based Systems",
+   "productFamily": "ESU",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5143581",
+     "fixedBuildNumber": "10.0.14393.9784",
+     "rebootRequired": "Yes"
+    }
+   ]
+  },
+  {
+   "product": "Windows 10 Version 1809 for 32-bit Systems",
+   "productFamily": "Windows",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5143582",
+     "fixedBuildNumber": "10.0.17763.9625",
+     "rebootRequired": "Yes"
+    }
+   ]
+  },
+  {
+   "product": "Windows 10 Version 1809 for x64-based Systems",
+   "productFamily": "Windows",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5143582",
+     "fixedBuildNumber": "10.0.17763.9625",
+     "rebootRequired": "Yes"
+    }
+   ]
+  },
+  {
+   "product": "Windows 10 Version 21H2 for 32-bit Systems",
+   "productFamily": "Windows",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5143583",
+     "fixedBuildNumber": "10.0.19044.7943",
+     "rebootRequired": "Yes"
+    }
+   ]
+  },
+  {
+   "product": "Windows 10 Version 1607 for 32-bit Systems",
+   "productFamily": "ESU",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5143581",
+     "fixedBuildNumber": "10.0.14393.9784",
+     "rebootRequired": "Yes"
+    }
+   ]
+  }
+ ],
+ "CVE-2026-118158": [
+  {
+   "product": "Microsoft Exchange Server Subscription Edition CU1",
+   "productFamily": "Server Software",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5133456",
+     "fixedBuildNumber": "15.02.2956.006",
+     "rebootRequired": "Yes"
+    }
+   ]
+  },
+  {
+   "product": "Microsoft Exchange Server Subscription Edition RTM",
+   "productFamily": "Server Software",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5133455",
+     "fixedBuildNumber": "15.02.2562.058",
+     "rebootRequired": "Yes"
+    }
+   ]
+  }
+ ],
+ "CVE-2026-130095": [
+  {
+   "product": "Microsoft 365 Apps for Enterprise for 32-bit Systems",
+   "productFamily": "Microsoft Office",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "Release Notes",
+     "fixedBuildNumber": "https://aka.ms/OfficeSecurityReleases",
+     "rebootRequired": null
+    }
+   ]
+  },
+  {
+   "product": "Microsoft Office LTSC 2024 for 32-bit editions",
+   "productFamily": "Microsoft Office",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "Release Notes",
+     "fixedBuildNumber": "16.0.17932.21216",
+     "rebootRequired": null
+    }
+   ]
+  },
+  {
+   "product": "Microsoft Office LTSC 2024 for 64-bit editions",
+   "productFamily": "Microsoft Office",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "Release Notes",
+     "fixedBuildNumber": "16.0.17932.21216",
+     "rebootRequired": null
+    }
+   ]
+  },
+  {
+   "product": "Microsoft 365 Apps for Enterprise for 64-bit Systems",
+   "productFamily": "Microsoft Office",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "Release Notes",
+     "fixedBuildNumber": "https://aka.ms/OfficeSecurityReleases",
+     "rebootRequired": null
+    }
+   ]
+  },
+  {
+   "product": "Microsoft Office LTSC 2021 for 32-bit editions",
+   "productFamily": "Microsoft Office",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "Release Notes",
+     "fixedBuildNumber": "16.0.14334.21116",
+     "rebootRequired": null
+    }
+   ]
+  },
+  {
+   "product": "Microsoft Office LTSC 2021 for 64-bit editions",
+   "productFamily": "Microsoft Office",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "Release Notes",
+     "fixedBuildNumber": "16.0.14334.21116",
+     "rebootRequired": null
+    }
+   ]
+  }
+ ],
+ "CVE-2026-130098": [
+  {
+   "product": "Microsoft Office LTSC 2024 for 32-bit editions",
+   "productFamily": "Microsoft Office",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "Release Notes",
+     "fixedBuildNumber": "16.0.17932.21216",
+     "rebootRequired": null
+    }
+   ]
+  },
+  {
+   "product": "Microsoft Office LTSC 2021 for 32-bit editions",
+   "productFamily": "Microsoft Office",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "Release Notes",
+     "fixedBuildNumber": "16.0.14334.21116",
+     "rebootRequired": null
+    }
+   ]
+  },
+  {
+   "product": "Microsoft 365 Apps for Enterprise for 32-bit Systems",
+   "productFamily": "Microsoft Office",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "Release Notes",
+     "fixedBuildNumber": "https://aka.ms/OfficeSecurityReleases",
+     "rebootRequired": null
+    }
+   ]
+  },
+  {
+   "product": "Microsoft Office LTSC 2021 for 64-bit editions",
+   "productFamily": "Microsoft Office",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "Release Notes",
+     "fixedBuildNumber": "16.0.14334.21116",
+     "rebootRequired": null
+    }
+   ]
+  },
+  {
+   "product": "Microsoft 365 Apps for Enterprise for 64-bit Systems",
+   "productFamily": "Microsoft Office",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "Release Notes",
+     "fixedBuildNumber": "https://aka.ms/OfficeSecurityReleases",
+     "rebootRequired": null
+    }
+   ]
+  },
+  {
+   "product": "Microsoft Office LTSC 2024 for 64-bit editions",
+   "productFamily": "Microsoft Office",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "Release Notes",
+     "fixedBuildNumber": "16.0.17932.21216",
+     "rebootRequired": null
+    }
+   ]
+  }
+ ],
+ "CVE-2026-130196": [
+  {
+   "product": "Microsoft SharePoint Server Subscription Edition",
+   "productFamily": "Microsoft Office",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5002953",
+     "fixedBuildNumber": "16.0.20326.20440",
+     "rebootRequired": null
+    }
+   ]
+  }
+ ],
+ "CVE-2026-132566": [
+  {
+   "product": "Windows 11 Version 26H1 for ARM64-based Systems",
+   "productFamily": "Windows",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5135564",
+     "fixedBuildNumber": "10.0.28000.3779",
+     "rebootRequired": "Yes"
+    }
+   ]
+  },
+  {
+   "product": "Windows Server 2025 (Server Core installation)",
+   "productFamily": "Windows",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5134635",
+     "fixedBuildNumber": "10.0.26100.34029",
+     "rebootRequired": "Yes"
+    },
+    {
+     "articleName": "5134633",
+     "fixedBuildNumber": "10.0.26100.33917",
+     "rebootRequired": "No"
+    }
+   ]
+  },
+  {
+   "product": "Windows 11 Version 26H2 for ARM64-based Systems",
+   "productFamily": "Windows",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5135566",
+     "fixedBuildNumber": "10.0.26300.10248",
+     "rebootRequired": "Yes"
+    },
+    {
+     "articleName": "5135659",
+     "fixedBuildNumber": "10.0.26300.10185",
+     "rebootRequired": "No"
+    }
+   ]
+  },
+  {
+   "product": "Windows 11 version 26H1 for x64-based Systems",
+   "productFamily": "Windows",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5135564",
+     "fixedBuildNumber": "10.0.28000.3779",
+     "rebootRequired": "Yes"
+    }
+   ]
+  },
+  {
+   "product": "Windows Server 2025",
+   "productFamily": "Windows",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5134635",
+     "fixedBuildNumber": "10.0.26100.34029",
+     "rebootRequired": "Yes"
+    },
+    {
+     "articleName": "5134633",
+     "fixedBuildNumber": "10.0.26100.33917",
+     "rebootRequired": "No"
+    }
+   ]
+  },
+  {
+   "product": "Windows 11 Version 26H2 for x64-based Systems",
+   "productFamily": "Windows",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5135566",
+     "fixedBuildNumber": "10.0.26300.10248",
+     "rebootRequired": "Yes"
+    },
+    {
+     "articleName": "5135659",
+     "fixedBuildNumber": "10.0.26300.10185",
+     "rebootRequired": "No"
+    }
+   ]
+  },
+  {
+   "product": "Windows 11 Version 25H2 for ARM64-based Systems",
+   "productFamily": "Windows",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5135566",
+     "fixedBuildNumber": "10.0.26200.10248",
+     "rebootRequired": "Yes"
+    },
+    {
+     "articleName": "5135659",
+     "fixedBuildNumber": "10.0.26200.10185",
+     "rebootRequired": "No"
+    }
+   ]
+  },
+  {
+   "product": "Windows 11 Version 25H2 for x64-based Systems",
+   "productFamily": "Windows",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5135566",
+     "fixedBuildNumber": "10.0.26200.10248",
+     "rebootRequired": "Yes"
+    },
+    {
+     "articleName": "5135659",
+     "fixedBuildNumber": "10.0.26200.10185",
+     "rebootRequired": "No"
+    }
+   ]
+  },
+  {
+   "product": "Windows 11 Version 24H2 for x64-based Systems",
+   "productFamily": "Windows",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5135566",
+     "fixedBuildNumber": "10.0.26100.10248",
+     "rebootRequired": "Yes"
+    },
+    {
+     "articleName": "5135659",
+     "fixedBuildNumber": "10.0.26100.10185",
+     "rebootRequired": "No"
+    }
+   ]
+  },
+  {
+   "product": "Windows 11 Version 24H2 for ARM64-based Systems",
+   "productFamily": "Windows",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5135566",
+     "fixedBuildNumber": "10.0.26100.10248",
+     "rebootRequired": "Yes"
+    },
+    {
+     "articleName": "5135659",
+     "fixedBuildNumber": "10.0.26100.10185",
+     "rebootRequired": "No"
+    }
+   ]
+  },
+  {
+   "product": "Windows Server 2022",
+   "productFamily": "Windows",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5133464",
+     "fixedBuildNumber": "10.0.20348.6016",
+     "rebootRequired": "Yes"
+    }
+   ]
+  },
+  {
+   "product": "Windows 10 Version 22H2 for ARM64-based Systems",
+   "productFamily": "ESU",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5134642",
+     "fixedBuildNumber": "10.0.19045.7940",
+     "rebootRequired": "Yes"
+    }
+   ]
+  },
+  {
+   "product": "Windows Server 2022 (Server Core installation)",
+   "productFamily": "Windows",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5133464",
+     "fixedBuildNumber": "10.0.20348.6016",
+     "rebootRequired": "Yes"
+    }
+   ]
+  },
+  {
+   "product": "Windows 10 Version 22H2 for x64-based Systems",
+   "productFamily": "ESU",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5134642",
+     "fixedBuildNumber": "10.0.19045.7940",
+     "rebootRequired": "Yes"
+    }
+   ]
+  },
+  {
+   "product": "Windows 10 Version 21H2 for ARM64-based Systems",
+   "productFamily": "Windows",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5134642",
+     "fixedBuildNumber": "10.0.19044.7940",
+     "rebootRequired": "Yes"
+    }
+   ]
+  },
+  {
+   "product": "Windows 10 Version 21H2 for 32-bit Systems",
+   "productFamily": "Windows",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5134642",
+     "fixedBuildNumber": "10.0.19044.7940",
+     "rebootRequired": "Yes"
+    }
+   ]
+  },
+  {
+   "product": "Windows 10 Version 1809 for x64-based Systems",
+   "productFamily": "Windows",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5134640",
+     "fixedBuildNumber": "10.0.17763.9623",
+     "rebootRequired": "Yes"
+    }
+   ]
+  },
+  {
+   "product": "Windows 10 Version 21H2 for x64-based Systems",
+   "productFamily": "Windows",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5134642",
+     "fixedBuildNumber": "10.0.19044.7940",
+     "rebootRequired": "Yes"
+    }
+   ]
+  },
+  {
+   "product": "Windows 10 Version 22H2 for 32-bit Systems",
+   "productFamily": "ESU",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5134642",
+     "fixedBuildNumber": "10.0.19045.7940",
+     "rebootRequired": "Yes"
+    }
+   ]
+  },
+  {
+   "product": "Windows Server 2019 (Server Core installation)",
+   "productFamily": "Windows",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5134640",
+     "fixedBuildNumber": "10.0.17763.9623",
+     "rebootRequired": "Yes"
+    }
+   ]
+  },
+  {
+   "product": "Windows Server 2016",
+   "productFamily": "ESU",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5134786",
+     "fixedBuildNumber": "10.0.14393.9782",
+     "rebootRequired": "Yes"
+    }
+   ]
+  },
+  {
+   "product": "Windows 10 Version 1607 for x64-based Systems",
+   "productFamily": "ESU",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5134786",
+     "fixedBuildNumber": "10.0.14393.9782",
+     "rebootRequired": "Yes"
+    }
+   ]
+  },
+  {
+   "product": "Windows Server 2019",
+   "productFamily": "Windows",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5134640",
+     "fixedBuildNumber": "10.0.17763.9623",
+     "rebootRequired": "Yes"
+    }
+   ]
+  },
+  {
+   "product": "Windows Server 2016 (Server Core installation)",
+   "productFamily": "ESU",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5134786",
+     "fixedBuildNumber": "10.0.14393.9782",
+     "rebootRequired": "Yes"
+    }
+   ]
+  },
+  {
+   "product": "Windows 10 Version 1809 for 32-bit Systems",
+   "productFamily": "Windows",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5134640",
+     "fixedBuildNumber": "10.0.17763.9623",
+     "rebootRequired": "Yes"
+    }
+   ]
+  },
+  {
+   "product": "Windows 10 Version 1607 for 32-bit Systems",
+   "productFamily": "ESU",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5134786",
+     "fixedBuildNumber": "10.0.14393.9782",
+     "rebootRequired": "Yes"
+    }
+   ]
+  }
+ ],
+ "CVE-2026-132575": [
+  {
+   "product": "Microsoft Exchange Server Subscription Edition CU1",
+   "productFamily": "Server Software",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5133456",
+     "fixedBuildNumber": "15.02.2956.006",
+     "rebootRequired": "Yes"
+    }
+   ]
+  },
+  {
+   "product": "Microsoft Exchange Server Subscription Edition RTM",
+   "productFamily": "Server Software",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5133455",
+     "fixedBuildNumber": "15.02.2562.058",
+     "rebootRequired": "Yes"
+    }
+   ]
+  }
+ ],
+ "CVE-2026-135332": [
+  {
+   "product": "Windows Defender",
+   "productFamily": "System Center",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "Release Notes",
+     "fixedBuildNumber": "1.1.26100.4",
+     "rebootRequired": "No"
+    }
+   ]
+  }
+ ],
+ "CVE-2026-135352": [
+  {
+   "product": "Windows Server 2025 (Server Core installation)",
+   "productFamily": "Windows",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5134635",
+     "fixedBuildNumber": "10.0.26100.34029",
+     "rebootRequired": "Yes"
+    },
+    {
+     "articleName": "5134633",
+     "fixedBuildNumber": "10.0.26100.33917",
+     "rebootRequired": "No"
+    }
+   ]
+  },
+  {
+   "product": "Windows 11 Version 25H2 for x64-based Systems",
+   "productFamily": "Windows",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5135566",
+     "fixedBuildNumber": "10.0.26200.10248",
+     "rebootRequired": "Yes"
+    },
+    {
+     "articleName": "5135659",
+     "fixedBuildNumber": "10.0.26200.10185",
+     "rebootRequired": "No"
+    }
+   ]
+  },
+  {
+   "product": "Windows 11 Version 24H2 for x64-based Systems",
+   "productFamily": "Windows",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5135566",
+     "fixedBuildNumber": "10.0.26100.10248",
+     "rebootRequired": "Yes"
+    },
+    {
+     "articleName": "5135659",
+     "fixedBuildNumber": "10.0.26100.10185",
+     "rebootRequired": "No"
+    }
+   ]
+  },
+  {
+   "product": "Windows 11 Version 26H2 for ARM64-based Systems",
+   "productFamily": "Windows",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5135566",
+     "fixedBuildNumber": "10.0.26300.10248",
+     "rebootRequired": "Yes"
+    },
+    {
+     "articleName": "5135659",
+     "fixedBuildNumber": "10.0.26300.10185",
+     "rebootRequired": "No"
+    }
+   ]
+  },
+  {
+   "product": "Windows 11 Version 26H2 for x64-based Systems",
+   "productFamily": "Windows",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5135566",
+     "fixedBuildNumber": "10.0.26300.10248",
+     "rebootRequired": "Yes"
+    },
+    {
+     "articleName": "5135659",
+     "fixedBuildNumber": "10.0.26300.10185",
+     "rebootRequired": "No"
+    }
+   ]
+  },
+  {
+   "product": "Windows 11 version 26H1 for x64-based Systems",
+   "productFamily": "Windows",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5135564",
+     "fixedBuildNumber": "10.0.28000.3779",
+     "rebootRequired": "Yes"
+    }
+   ]
+  },
+  {
+   "product": "Windows 11 Version 26H1 for ARM64-based Systems",
+   "productFamily": "Windows",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5135564",
+     "fixedBuildNumber": "10.0.28000.3779",
+     "rebootRequired": "Yes"
+    }
+   ]
+  },
+  {
+   "product": "Windows 11 Version 25H2 for ARM64-based Systems",
+   "productFamily": "Windows",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5135566",
+     "fixedBuildNumber": "10.0.26200.10248",
+     "rebootRequired": "Yes"
+    },
+    {
+     "articleName": "5135659",
+     "fixedBuildNumber": "10.0.26200.10185",
+     "rebootRequired": "No"
+    }
+   ]
+  },
+  {
+   "product": "Windows Server 2025",
+   "productFamily": "Windows",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5134635",
+     "fixedBuildNumber": "10.0.26100.34029",
+     "rebootRequired": "Yes"
+    },
+    {
+     "articleName": "5134633",
+     "fixedBuildNumber": "10.0.26100.33917",
+     "rebootRequired": "No"
+    }
+   ]
+  },
+  {
+   "product": "Windows 11 Version 24H2 for ARM64-based Systems",
+   "productFamily": "Windows",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5135566",
+     "fixedBuildNumber": "10.0.26100.10248",
+     "rebootRequired": "Yes"
+    },
+    {
+     "articleName": "5135659",
+     "fixedBuildNumber": "10.0.26100.10185",
+     "rebootRequired": "No"
+    }
+   ]
+  },
+  {
+   "product": "Windows Server 2022 (Server Core installation)",
+   "productFamily": "Windows",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5133464",
+     "fixedBuildNumber": "10.0.20348.6016",
+     "rebootRequired": "Yes"
+    }
+   ]
+  },
+  {
+   "product": "Windows Server 2022",
+   "productFamily": "Windows",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5133464",
+     "fixedBuildNumber": "10.0.20348.6016",
+     "rebootRequired": "Yes"
+    }
+   ]
+  },
+  {
+   "product": "Microsoft Visual Studio 2022 version 17.14",
+   "productFamily": "Developer Tools",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "Release Notes",
+     "fixedBuildNumber": "17.14.46",
+     "rebootRequired": "Yes"
+    }
+   ]
+  },
+  {
+   "product": ".NET 11.0 installed on Windows",
+   "productFamily": "Developer Tools",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5137382",
+     "fixedBuildNumber": "11.0.1",
+     "rebootRequired": null
+    }
+   ]
+  },
+  {
+   "product": ".NET 10.0 installed on Windows",
+   "productFamily": "Developer Tools",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5137383",
+     "fixedBuildNumber": "10.0.16",
+     "rebootRequired": null
+    }
+   ]
+  },
+  {
+   "product": "Microsoft Visual Studio 2026 version 18.11",
+   "productFamily": "Developer Tools",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "Release Notes",
+     "fixedBuildNumber": "18.11.5",
+     "rebootRequired": "Yes"
+    }
+   ]
+  },
+  {
+   "product": "Microsoft Visual Studio 2026 version 18.12",
+   "productFamily": "Developer Tools",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "Release Notes",
+     "fixedBuildNumber": "18.12.2",
+     "rebootRequired": "Yes"
+    }
+   ]
+  }
+ ],
+ "CVE-2026-135353": [
+  {
+   "product": "Windows 10 Version 22H2 for 32-bit Systems",
+   "productFamily": "ESU",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5134642",
+     "fixedBuildNumber": "10.0.19045.7940",
+     "rebootRequired": "Yes"
+    }
+   ]
+  },
+  {
+   "product": "Windows Server 2025",
+   "productFamily": "Windows",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5134635",
+     "fixedBuildNumber": "10.0.26100.34029",
+     "rebootRequired": "Yes"
+    },
+    {
+     "articleName": "5134633",
+     "fixedBuildNumber": "10.0.26100.33917",
+     "rebootRequired": "No"
+    }
+   ]
+  },
+  {
+   "product": "Windows Server 2022",
+   "productFamily": "Windows",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5133464",
+     "fixedBuildNumber": "10.0.20348.6016",
+     "rebootRequired": "Yes"
+    }
+   ]
+  },
+  {
+   "product": "Windows 10 Version 22H2 for x64-based Systems",
+   "productFamily": "ESU",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5134642",
+     "fixedBuildNumber": "10.0.19045.7940",
+     "rebootRequired": "Yes"
+    }
+   ]
+  },
+  {
+   "product": "Windows 10 Version 1607 for x64-based Systems",
+   "productFamily": "ESU",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5134786",
+     "fixedBuildNumber": "10.0.14393.9782",
+     "rebootRequired": "Yes"
+    }
+   ]
+  },
+  {
+   "product": "Windows 11 Version 25H2 for ARM64-based Systems",
+   "productFamily": "Windows",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5135566",
+     "fixedBuildNumber": "10.0.26200.10248",
+     "rebootRequired": "Yes"
+    },
+    {
+     "articleName": "5135659",
+     "fixedBuildNumber": "10.0.26200.10185",
+     "rebootRequired": "No"
+    }
+   ]
+  },
+  {
+   "product": "Windows 10 Version 1809 for x64-based Systems",
+   "productFamily": "Windows",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5134640",
+     "fixedBuildNumber": "10.0.17763.9623",
+     "rebootRequired": "Yes"
+    }
+   ]
+  },
+  {
+   "product": "Windows 10 Version 1809 for 32-bit Systems",
+   "productFamily": "Windows",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5134640",
+     "fixedBuildNumber": "10.0.17763.9623",
+     "rebootRequired": "Yes"
+    }
+   ]
+  },
+  {
+   "product": "Windows Server 2022 (Server Core installation)",
+   "productFamily": "Windows",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5133464",
+     "fixedBuildNumber": "10.0.20348.6016",
+     "rebootRequired": "Yes"
+    }
+   ]
+  },
+  {
+   "product": "Windows 11 Version 26H2 for ARM64-based Systems",
+   "productFamily": "Windows",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5135566",
+     "fixedBuildNumber": "10.0.26300.10248",
+     "rebootRequired": "Yes"
+    },
+    {
+     "articleName": "5135659",
+     "fixedBuildNumber": "10.0.26300.10185",
+     "rebootRequired": "No"
+    }
+   ]
+  },
+  {
+   "product": "Windows 10 Version 21H2 for x64-based Systems",
+   "productFamily": "Windows",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5134642",
+     "fixedBuildNumber": "10.0.19044.7940",
+     "rebootRequired": "Yes"
+    }
+   ]
+  },
+  {
+   "product": "Windows 10 Version 21H2 for ARM64-based Systems",
+   "productFamily": "Windows",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5134642",
+     "fixedBuildNumber": "10.0.19044.7940",
+     "rebootRequired": "Yes"
+    }
+   ]
+  },
+  {
+   "product": "Windows 11 version 26H1 for x64-based Systems",
+   "productFamily": "Windows",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5135564",
+     "fixedBuildNumber": "10.0.28000.3779",
+     "rebootRequired": "Yes"
+    }
+   ]
+  },
+  {
+   "product": "Windows 11 Version 26H1 for ARM64-based Systems",
+   "productFamily": "Windows",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5135564",
+     "fixedBuildNumber": "10.0.28000.3779",
+     "rebootRequired": "Yes"
+    }
+   ]
+  },
+  {
+   "product": "Windows Server 2025 (Server Core installation)",
+   "productFamily": "Windows",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5134635",
+     "fixedBuildNumber": "10.0.26100.34029",
+     "rebootRequired": "Yes"
+    },
+    {
+     "articleName": "5134633",
+     "fixedBuildNumber": "10.0.26100.33917",
+     "rebootRequired": "No"
+    }
+   ]
+  },
+  {
+   "product": "Windows 11 Version 25H2 for x64-based Systems",
+   "productFamily": "Windows",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5135566",
+     "fixedBuildNumber": "10.0.26200.10248",
+     "rebootRequired": "Yes"
+    },
+    {
+     "articleName": "5135659",
+     "fixedBuildNumber": "10.0.26200.10185",
+     "rebootRequired": "No"
+    }
+   ]
+  },
+  {
+   "product": "Windows 11 Version 26H2 for x64-based Systems",
+   "productFamily": "Windows",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5135566",
+     "fixedBuildNumber": "10.0.26300.10248",
+     "rebootRequired": "Yes"
+    },
+    {
+     "articleName": "5135659",
+     "fixedBuildNumber": "10.0.26300.10185",
+     "rebootRequired": "No"
+    }
+   ]
+  },
+  {
+   "product": "Windows 11 Version 24H2 for ARM64-based Systems",
+   "productFamily": "Windows",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5135566",
+     "fixedBuildNumber": "10.0.26100.10248",
+     "rebootRequired": "Yes"
+    },
+    {
+     "articleName": "5135659",
+     "fixedBuildNumber": "10.0.26100.10185",
+     "rebootRequired": "No"
+    }
+   ]
+  },
+  {
+   "product": "Windows 11 Version 24H2 for x64-based Systems",
+   "productFamily": "Windows",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5135566",
+     "fixedBuildNumber": "10.0.26100.10248",
+     "rebootRequired": "Yes"
+    },
+    {
+     "articleName": "5135659",
+     "fixedBuildNumber": "10.0.26100.10185",
+     "rebootRequired": "No"
+    }
+   ]
+  },
+  {
+   "product": "Windows 10 Version 22H2 for ARM64-based Systems",
+   "productFamily": "ESU",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5134642",
+     "fixedBuildNumber": "10.0.19045.7940",
+     "rebootRequired": "Yes"
+    }
+   ]
+  },
+  {
+   "product": "Windows 10 Version 21H2 for 32-bit Systems",
+   "productFamily": "Windows",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5134642",
+     "fixedBuildNumber": "10.0.19044.7940",
+     "rebootRequired": "Yes"
+    }
+   ]
+  },
+  {
+   "product": "Windows Server 2019 (Server Core installation)",
+   "productFamily": "Windows",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5134640",
+     "fixedBuildNumber": "10.0.17763.9623",
+     "rebootRequired": "Yes"
+    }
+   ]
+  },
+  {
+   "product": "Windows Server 2019",
+   "productFamily": "Windows",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5134640",
+     "fixedBuildNumber": "10.0.17763.9623",
+     "rebootRequired": "Yes"
+    }
+   ]
+  },
+  {
+   "product": "Windows Server 2016",
+   "productFamily": "ESU",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5134786",
+     "fixedBuildNumber": "10.0.14393.9782",
+     "rebootRequired": "Yes"
+    }
+   ]
+  },
+  {
+   "product": "Windows Server 2016 (Server Core installation)",
+   "productFamily": "ESU",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5134786",
+     "fixedBuildNumber": "10.0.14393.9782",
+     "rebootRequired": "Yes"
+    }
+   ]
+  },
+  {
+   "product": "Windows 10 Version 1607 for 32-bit Systems",
+   "productFamily": "ESU",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5134786",
+     "fixedBuildNumber": "10.0.14393.9782",
+     "rebootRequired": "Yes"
+    }
+   ]
+  }
+ ],
+ "CVE-2026-136562": [
+  {
+   "product": "Microsoft SharePoint Server Subscription Edition",
+   "productFamily": "Microsoft Office",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5002953",
+     "fixedBuildNumber": "16.0.20326.20440",
+     "rebootRequired": null
+    }
+   ]
+  }
+ ],
+ "CVE-2026-141666": [
+  {
+   "product": "Microsoft Office for Android",
+   "productFamily": "Microsoft Office",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "Release Notes",
+     "fixedBuildNumber": "16.0.20729.20036",
+     "rebootRequired": null
+    }
+   ]
+  }
+ ],
+ "CVE-2026-145700": [
+  {
+   "product": "Microsoft Tunnel VPN Gateway",
+   "productFamily": "Apps",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "Release Notes",
+     "fixedBuildNumber": "20261028.3",
+     "rebootRequired": "Yes"
+    }
+   ]
+  }
+ ],
+ "CVE-2026-139933": [
+  {
+   "product": "Microsoft Teams SDK",
+   "productFamily": "Developer Tools",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "Release Notes",
+     "fixedBuildNumber": "2.2.2",
+     "rebootRequired": "Yes"
+    }
+   ]
+  },
+  {
+   "product": "Microsoft Teams SDK",
+   "productFamily": "Developer Tools",
+   "productStatus": "fixed",
+   "severity": "Important",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "Release Notes",
+     "fixedBuildNumber": "2.2.2",
+     "rebootRequired": "Yes"
+    }
+   ]
+  },
+  {
+   "product": "Microsoft Teams SDK",
+   "productFamily": "Developer Tools",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "Release Notes",
+     "fixedBuildNumber": "2.2.2",
+     "rebootRequired": "Yes"
+    }
+   ]
+  }
+ ],
+ "CVE-2026-132569": [
+  {
+   "product": "Microsoft Exchange Server Subscription Edition CU1",
+   "productFamily": "Server Software",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5133456",
+     "fixedBuildNumber": "15.02.2956.006",
+     "rebootRequired": "Yes"
+    }
+   ]
+  },
+  {
+   "product": "Microsoft Exchange Server Subscription Edition RTM",
+   "productFamily": "Server Software",
+   "productStatus": "fixed",
+   "severity": "Critical",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5133455",
+     "fixedBuildNumber": "15.02.2562.058",
+     "rebootRequired": "Yes"
+    }
+   ]
+  }
+ ],
+ "CVE-2026-20961": [
+  {
+   "product": "Microsoft Entra Connect",
+   "productFamily": "Azure",
+   "productStatus": "fixed",
+   "severity": "Important",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "Release Notes",
+     "fixedBuildNumber": null,
+     "rebootRequired": "No"
+    }
+   ]
+  }
+ ],
+ "CVE-2026-135312": [
+  {
+   "product": "Windows 11 Version 25H2 for ARM64-based Systems",
+   "productFamily": "Windows",
+   "productStatus": "fixed",
+   "severity": "Important",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5135566",
+     "fixedBuildNumber": "10.0.26200.10248",
+     "rebootRequired": "Yes"
+    },
+    {
+     "articleName": "5135659",
+     "fixedBuildNumber": "10.0.26200.10185",
+     "rebootRequired": "No"
+    }
+   ]
+  },
+  {
+   "product": "Windows 11 Version 26H1 for ARM64-based Systems",
+   "productFamily": "Windows",
+   "productStatus": "fixed",
+   "severity": "Important",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5135564",
+     "fixedBuildNumber": "10.0.28000.3779",
+     "rebootRequired": "Yes"
+    }
+   ]
+  },
+  {
+   "product": "Windows Server 2025",
+   "productFamily": "Windows",
+   "productStatus": "fixed",
+   "severity": "Important",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5134635",
+     "fixedBuildNumber": "10.0.26100.34029",
+     "rebootRequired": "Yes"
+    },
+    {
+     "articleName": "5134633",
+     "fixedBuildNumber": "10.0.26100.33917",
+     "rebootRequired": "No"
+    }
+   ]
+  },
+  {
+   "product": "Windows 11 version 26H1 for x64-based Systems",
+   "productFamily": "Windows",
+   "productStatus": "fixed",
+   "severity": "Important",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5135564",
+     "fixedBuildNumber": "10.0.28000.3779",
+     "rebootRequired": "Yes"
+    }
+   ]
+  },
+  {
+   "product": "Windows 11 Version 26H2 for ARM64-based Systems",
+   "productFamily": "Windows",
+   "productStatus": "fixed",
+   "severity": "Important",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5135566",
+     "fixedBuildNumber": "10.0.26300.10248",
+     "rebootRequired": "Yes"
+    },
+    {
+     "articleName": "5135659",
+     "fixedBuildNumber": "10.0.26300.10185",
+     "rebootRequired": "No"
+    }
+   ]
+  },
+  {
+   "product": "Windows Server 2025 (Server Core installation)",
+   "productFamily": "Windows",
+   "productStatus": "fixed",
+   "severity": "Important",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5134635",
+     "fixedBuildNumber": "10.0.26100.34029",
+     "rebootRequired": "Yes"
+    },
+    {
+     "articleName": "5134633",
+     "fixedBuildNumber": "10.0.26100.33917",
+     "rebootRequired": "No"
+    }
+   ]
+  },
+  {
+   "product": "Windows 11 Version 24H2 for ARM64-based Systems",
+   "productFamily": "Windows",
+   "productStatus": "fixed",
+   "severity": "Important",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5135566",
+     "fixedBuildNumber": "10.0.26100.10248",
+     "rebootRequired": "Yes"
+    },
+    {
+     "articleName": "5135659",
+     "fixedBuildNumber": "10.0.26100.10185",
+     "rebootRequired": "No"
+    }
+   ]
+  },
+  {
+   "product": "Windows 11 Version 26H2 for x64-based Systems",
+   "productFamily": "Windows",
+   "productStatus": "fixed",
+   "severity": "Important",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5135566",
+     "fixedBuildNumber": "10.0.26300.10248",
+     "rebootRequired": "Yes"
+    },
+    {
+     "articleName": "5135659",
+     "fixedBuildNumber": "10.0.26300.10185",
+     "rebootRequired": "No"
+    }
+   ]
+  },
+  {
+   "product": "Windows 11 Version 25H2 for x64-based Systems",
+   "productFamily": "Windows",
+   "productStatus": "fixed",
+   "severity": "Important",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5135566",
+     "fixedBuildNumber": "10.0.26200.10248",
+     "rebootRequired": "Yes"
+    },
+    {
+     "articleName": "5135659",
+     "fixedBuildNumber": "10.0.26200.10185",
+     "rebootRequired": "No"
+    }
+   ]
+  },
+  {
+   "product": "Windows 11 Version 24H2 for x64-based Systems",
+   "productFamily": "Windows",
+   "productStatus": "fixed",
+   "severity": "Important",
+   "releaseNumber": "2026-Dec",
+   "kbArticles": [
+    {
+     "articleName": "5135566",
+     "fixedBuildNumber": "10.0.26100.10248",
+     "rebootRequired": "Yes"
+    },
+    {
+     "articleName": "5135659",
+     "fixedBuildNumber": "10.0.26100.10185",
+     "rebootRequired": "No"
+    }
+   ]
+  }
+ ]
+}

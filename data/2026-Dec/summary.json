@@ -1,0 +1,1932 @@
+{
+ "month": "2026-Dec",
+ "release": "2026-12-08T16:00:00+00:00",
+ "release_uk": "Tue 8 Dec 2026, 16:00 GMT",
+ "deadlines": {
+  "P1": {
+   "utc": "2026-12-10T16:00:00+00:00",
+   "uk": "Thu 10 Dec 2026, 16:00 GMT"
+  },
+  "P1_internet": {
+   "utc": "2026-12-09T16:00:00+00:00",
+   "uk": "Wed 9 Dec 2026, 16:00 GMT"
+  },
+  "P2": {
+   "utc": "2026-12-15T16:00:00+00:00",
+   "uk": "Tue 15 Dec 2026, 16:00 GMT"
+  },
+  "P2_internet": {
+   "utc": "2026-12-13T16:00:00+00:00",
+   "uk": "Sun 13 Dec 2026, 16:00 GMT"
+  },
+  "P3": {
+   "utc": "2026-12-22T16:00:00+00:00",
+   "uk": "Tue 22 Dec 2026, 16:00 GMT"
+  },
+  "P4": {
+   "utc": "2026-12-22T16:00:00+00:00",
+   "uk": "Tue 22 Dec 2026, 16:00 GMT"
+  },
+  "cyber_essentials": {
+   "utc": "2026-12-22T16:00:00+00:00",
+   "uk": "Tue 22 Dec 2026, 16:00 GMT"
+  }
+ },
+ "counts": {
+  "all": 3212,
+  "microsoft": 1336,
+  "microsoft_install_needed": 1330,
+  "chrome": 202,
+  "other_organisations": 1674,
+  "customer_action": 3206,
+  "critical_customer_action": 104,
+  "zero_days": 4,
+  "publicly_disclosed": 3,
+  "kev_listed": 4,
+  "P1": 4,
+  "P2": 16,
+  "P3": 86,
+  "P4": 3100,
+  "P4_by_severity": {
+   "Important": 1224,
+   "unrated": 1876
+  },
+  "P3_preauth_high_complexity": 14
+ },
+ "P1": [
+  {
+   "cve": "CVE-2026-139934",
+   "title": "Azure API Management Elevation of Privilege Vulnerability",
+   "component": "Azure API Management",
+   "severity": "Critical",
+   "impact": "Elevation of Privilege",
+   "baseScore": "9.8",
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C",
+   "exploited": "Yes",
+   "publiclyDisclosed": "No",
+   "exploitability": "Exploitation Less Likely",
+   "cwe": [
+    "CWE-863: Incorrect Authorization"
+   ],
+   "issuingCna": "Microsoft",
+   "kev": {
+    "dateAdded": "2026-12-04",
+    "dueDate": "2026-12-07",
+    "ransomware": "Unknown"
+   }
+  },
+  {
+   "cve": "CVE-2026-142748",
+   "title": ".NET Framework Remote Code Execution Vulnerability",
+   "component": ".NET Framework",
+   "severity": "Critical",
+   "impact": "Remote Code Execution",
+   "baseScore": "9.8",
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C",
+   "exploited": "Yes",
+   "publiclyDisclosed": "No",
+   "exploitability": "Exploitation More Likely",
+   "cwe": [
+    "CWE-94: Improper Control of Generation of Code ('Code Injection')"
+   ],
+   "issuingCna": "Microsoft",
+   "kev": {
+    "dateAdded": "2026-12-09",
+    "dueDate": "2026-12-12",
+    "ransomware": "Known"
+   }
+  },
+  {
+   "cve": "CVE-2026-145693",
+   "title": "Microsoft Exchange Server Spoofing Vulnerability",
+   "component": "Microsoft Exchange Server",
+   "severity": "Critical",
+   "impact": "Spoofing",
+   "baseScore": "9.3",
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:N/E:F/RL:O/RC:C",
+   "exploited": "Yes",
+   "publiclyDisclosed": "No",
+   "exploitability": "Exploitation Detected",
+   "cwe": [
+    "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')"
+   ],
+   "issuingCna": "Microsoft",
+   "kev": {
+    "dateAdded": "2026-12-07",
+    "dueDate": "2026-12-10",
+    "ransomware": "Unknown"
+   }
+  },
+  {
+   "cve": "CVE-2026-105519",
+   "title": "Microsoft Internet Information Services Remote Code Execution Vulnerability",
+   "component": "Microsoft Internet Information Services",
+   "severity": "Critical",
+   "impact": "Remote Code Execution",
+   "baseScore": "8.1",
+   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C",
+   "exploited": "Yes",
+   "publiclyDisclosed": "Yes",
+   "exploitability": "Exploitation Detected",
+   "cwe": [
+    "CWE-41: Improper Resolution of Path Equivalence"
+   ],
+   "issuingCna": "Microsoft",
+   "kev": {
+    "dateAdded": "2026-12-10",
+    "dueDate": "2026-12-13",
+    "ransomware": "Unknown"
+   }
+  }
+ ],
+ "P2": [
+  {
+   "cve": "CVE-2026-118158",
+   "title": "Microsoft Exchange Server Remote Code Execution Vulnerability",
+   "component": "Microsoft Exchange Server",
+   "severity": "Critical",
+   "impact": "Remote Code Execution",
+   "baseScore": "9.8",
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C",
+   "exploited": "No",
+   "publiclyDisclosed": "No",
+   "exploitability": "Exploitation Less Likely",
+   "cwe": [
+    "CWE-416: Use After Free"
+   ],
+   "issuingCna": "Microsoft",
+   "kev": null
+  },
+  {
+   "cve": "CVE-2026-130095",
+   "title": "Microsoft Office Visio Remote Code Execution Vulnerability",
+   "component": "Microsoft Office Visio",
+   "severity": "Critical",
+   "impact": "Remote Code Execution",
+   "baseScore": "9.8",
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C",
+   "exploited": "No",
+   "publiclyDisclosed": "No",
+   "exploitability": "Exploitation Less Likely",
+   "cwe": [
+    "CWE-416: Use After Free"
+   ],
+   "issuingCna": "Microsoft",
+   "kev": null
+  },
+  {
+   "cve": "CVE-2026-130098",
+   "title": "Microsoft Office Visio Remote Code Execution Vulnerability",
+   "component": "Microsoft Office Visio",
+   "severity": "Critical",
+   "impact": "Remote Code Execution",
+   "baseScore": "9.8",
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C",
+   "exploited": "No",
+   "publiclyDisclosed": "No",
+   "exploitability": "Exploitation Less Likely",
+   "cwe": [
+    "CWE-416: Use After Free"
+   ],
+   "issuingCna": "Microsoft",
+   "kev": null
+  },
+  {
+   "cve": "CVE-2026-130196",
+   "title": "Microsoft Office SharePoint Remote Code Execution Vulnerability",
+   "component": "Microsoft Office SharePoint",
+   "severity": "Critical",
+   "impact": "Remote Code Execution",
+   "baseScore": "9.8",
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C",
+   "exploited": "No",
+   "publiclyDisclosed": "No",
+   "exploitability": "Exploitation More Likely",
+   "cwe": [
+    "CWE-502: Deserialization of Untrusted Data"
+   ],
+   "issuingCna": "Microsoft",
+   "kev": null
+  },
+  {
+   "cve": "CVE-2026-132566",
+   "title": "Windows Kerberos Remote Code Execution Vulnerability",
+   "component": "Windows Kerberos",
+   "severity": "Critical",
+   "impact": "Remote Code Execution",
+   "baseScore": "9.8",
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C",
+   "exploited": "No",
+   "publiclyDisclosed": "No",
+   "exploitability": "Exploitation Less Likely",
+   "cwe": [
+    "CWE-787: Out-of-bounds Write"
+   ],
+   "issuingCna": "Microsoft",
+   "kev": null
+  },
+  {
+   "cve": "CVE-2026-132575",
+   "title": "Microsoft Exchange Server Remote Code Execution Vulnerability",
+   "component": "Microsoft Exchange Server",
+   "severity": "Critical",
+   "impact": "Remote Code Execution",
+   "baseScore": "9.8",
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C",
+   "exploited": "No",
+   "publiclyDisclosed": "No",
+   "exploitability": "Exploitation Less Likely",
+   "cwe": [
+    "CWE-416: Use After Free"
+   ],
+   "issuingCna": "Microsoft",
+   "kev": null
+  },
+  {
+   "cve": "CVE-2026-135332",
+   "title": "Microsoft Defender Remote Code Execution Vulnerability",
+   "component": "Microsoft Defender",
+   "severity": "Critical",
+   "impact": "Remote Code Execution",
+   "baseScore": "9.8",
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C",
+   "exploited": "No",
+   "publiclyDisclosed": "No",
+   "exploitability": "Exploitation Less Likely",
+   "cwe": [
+    "CWE-122: Heap-based Buffer Overflow"
+   ],
+   "issuingCna": "Microsoft",
+   "kev": null
+  },
+  {
+   "cve": "CVE-2026-135352",
+   "title": "Microsoft QUIC Remote Code Execution Vulnerability",
+   "component": "Microsoft QUIC",
+   "severity": "Critical",
+   "impact": "Remote Code Execution",
+   "baseScore": "9.8",
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C",
+   "exploited": "No",
+   "publiclyDisclosed": "No",
+   "exploitability": "Exploitation Less Likely",
+   "cwe": [
+    "CWE-416: Use After Free"
+   ],
+   "issuingCna": "Microsoft",
+   "kev": null
+  },
+  {
+   "cve": "CVE-2026-135353",
+   "title": "Windows OLE Remote Code Execution Vulnerability",
+   "component": "Windows OLE",
+   "severity": "Critical",
+   "impact": "Remote Code Execution",
+   "baseScore": "9.8",
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C",
+   "exploited": "No",
+   "publiclyDisclosed": "No",
+   "exploitability": "Exploitation More Likely",
+   "cwe": [
+    "CWE-787: Out-of-bounds Write"
+   ],
+   "issuingCna": "Microsoft",
+   "kev": null
+  },
+  {
+   "cve": "CVE-2026-136562",
+   "title": "Microsoft Office SharePoint Remote Code Execution Vulnerability",
+   "component": "Microsoft Office SharePoint",
+   "severity": "Critical",
+   "impact": "Remote Code Execution",
+   "baseScore": "9.8",
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C",
+   "exploited": "No",
+   "publiclyDisclosed": "No",
+   "exploitability": "Exploitation More Likely",
+   "cwe": [
+    "CWE-122: Heap-based Buffer Overflow"
+   ],
+   "issuingCna": "Microsoft",
+   "kev": null
+  },
+  {
+   "cve": "CVE-2026-141666",
+   "title": "Windows Imaging Component Remote Code Execution Vulnerability",
+   "component": "Windows Imaging Component",
+   "severity": "Critical",
+   "impact": "Remote Code Execution",
+   "baseScore": "9.8",
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C",
+   "exploited": "No",
+   "publiclyDisclosed": "No",
+   "exploitability": "Exploitation Less Likely",
+   "cwe": [
+    "CWE-122: Heap-based Buffer Overflow"
+   ],
+   "issuingCna": "Microsoft",
+   "kev": null
+  },
+  {
+   "cve": "CVE-2026-145700",
+   "title": "Microsoft Intune Remote Code Execution Vulnerability",
+   "component": "Microsoft Intune",
+   "severity": "Critical",
+   "impact": "Remote Code Execution",
+   "baseScore": "9.8",
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C",
+   "exploited": "No",
+   "publiclyDisclosed": "No",
+   "exploitability": "Exploitation Less Likely",
+   "cwe": [
+    "CWE-122: Heap-based Buffer Overflow"
+   ],
+   "issuingCna": "Microsoft",
+   "kev": null
+  },
+  {
+   "cve": "CVE-2026-139933",
+   "title": "Microsoft Teams SDK Spoofing Vulnerability",
+   "component": "Microsoft Teams SDK",
+   "severity": "Critical",
+   "impact": "Spoofing",
+   "baseScore": "9.1",
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N/E:U/RL:O/RC:C",
+   "exploited": "No",
+   "publiclyDisclosed": "No",
+   "exploitability": "Exploitation Less Likely",
+   "cwe": [
+    "CWE-347: Improper Verification of Cryptographic Signature"
+   ],
+   "issuingCna": "Microsoft",
+   "kev": null
+  },
+  {
+   "cve": "CVE-2026-132569",
+   "title": "Microsoft Exchange Server Remote Code Execution Vulnerability",
+   "component": "Microsoft Exchange Server",
+   "severity": "Critical",
+   "impact": "Remote Code Execution",
+   "baseScore": "8.1",
+   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C",
+   "exploited": "No",
+   "publiclyDisclosed": "No",
+   "exploitability": "Exploitation More Likely",
+   "cwe": [
+    "CWE-122: Heap-based Buffer Overflow"
+   ],
+   "issuingCna": "Microsoft",
+   "kev": null
+  },
+  {
+   "cve": "CVE-2026-20961",
+   "title": "Microsoft Entra Connect Elevation of Privilege Vulnerability",
+   "component": "Microsoft Entra Connect Sync",
+   "severity": "Important",
+   "impact": "Elevation of Privilege",
+   "baseScore": "7.2",
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C",
+   "exploited": "No",
+   "publiclyDisclosed": "Yes",
+   "exploitability": "Exploitation Less Likely",
+   "cwe": [
+    "CWE-863: Incorrect Authorization"
+   ],
+   "issuingCna": "Microsoft",
+   "kev": null
+  },
+  {
+   "cve": "CVE-2026-135312",
+   "title": "Windows Narrator Elevation of Privilege Vulnerability",
+   "component": "Windows Narrator",
+   "severity": "Important",
+   "impact": "Elevation of Privilege",
+   "baseScore": "6.8",
+   "vector": "CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C",
+   "exploited": "No",
+   "publiclyDisclosed": "Yes",
+   "exploitability": "Exploitation Less Likely",
+   "cwe": [
+    "CWE-288: Authentication Bypass Using an Alternate Path or Channel"
+   ],
+   "issuingCna": "Microsoft",
+   "kev": null
+  }
+ ],
+ "P3": [
+  {
+   "cve": "CVE-2026-144371",
+   "title": "Windows Hyper-V Elevation of Privilege Vulnerability",
+   "component": "Windows Hyper-V",
+   "severity": "Critical",
+   "impact": "Elevation of Privilege",
+   "baseScore": "9.0",
+   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:H/E:U/RL:O/RC:C",
+   "exploited": "No",
+   "publiclyDisclosed": "No",
+   "exploitability": "Exploitation Less Likely",
+   "cwe": [
+    "CWE-416: Use After Free"
+   ],
+   "issuingCna": "Microsoft",
+   "kev": null
+  },
+  {
+   "cve": "CVE-2026-122205",
+   "title": "Microsoft Windows Codecs Library Remote Code Execution Vulnerability",
+   "component": "Microsoft Windows Codecs Library",
+   "severity": "Critical",
+   "impact": "Remote Code Execution",
+   "baseScore": "8.8",
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C",
+   "exploited": "No",
+   "publiclyDisclosed": "No",
+   "exploitability": "Exploitation Less Likely",
+   "cwe": [
+    "CWE-122: Heap-based Buffer Overflow"
+   ],
+   "issuingCna": "Microsoft",
+   "kev": null
+  },
+  {
+   "cve": "CVE-2026-122208",
+   "title": "Windows App Client for Windows Desktop Remote Code Execution Vulnerability",
+   "component": "Windows Remote Desktop",
+   "severity": "Critical",
+   "impact": "Remote Code Execution",
+   "baseScore": "8.8",
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C",
+   "exploited": "No",
+   "publiclyDisclosed": "No",
+   "exploitability": "Exploitation Less Likely",
+   "cwe": [
+    "CWE-122: Heap-based Buffer Overflow"
+   ],
+   "issuingCna": "Microsoft",
+   "kev": null
+  },
+  {
+   "cve": "CVE-2026-122940",
+   "title": "Microsoft Office Excel Remote Code Execution Vulnerability",
+   "component": "Microsoft Office Excel",
+   "severity": "Critical",
+   "impact": "Remote Code Execution",
+   "baseScore": "8.8",
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C",
+   "exploited": "No",
+   "publiclyDisclosed": "No",
+   "exploitability": "Exploitation Less Likely",
+   "cwe": [
+    "CWE-122: Heap-based Buffer Overflow"
+   ],
+   "issuingCna": "Microsoft",
+   "kev": null
+  },
+  {
+   "cve": "CVE-2026-126515",
+   "title": "Windows Imaging Component Remote Code Execution Vulnerability",
+   "component": "Windows Imaging Component",
+   "severity": "Critical",
+   "impact": "Remote Code Execution",
+   "baseScore": "8.8",
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C",
+   "exploited": "No",
+   "publiclyDisclosed": "No",
+   "exploitability": "Exploitation Less Likely",
+   "cwe": [
+    "CWE-416: Use After Free"
+   ],
+   "issuingCna": "Microsoft",
+   "kev": null
+  },
+  {
+   "cve": "CVE-2026-128283",
+   "title": "Microsoft Graphics Component Remote Code Execution Vulnerability",
+   "component": "Microsoft Graphics Component",
+   "severity": "Critical",
+   "impact": "Remote Code Execution",
+   "baseScore": "8.8",
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C",
+   "exploited": "No",
+   "publiclyDisclosed": "No",
+   "exploitability": "Exploitation Less Likely",
+   "cwe": [
+    "CWE-190: Integer Overflow or Wraparound"
+   ],
+   "issuingCna": "Microsoft",
+   "kev": null
+  },
+  {
+   "cve": "CVE-2026-129200",
+   "title": "Windows CNG Key Isolation Service Elevation of Privilege Vulnerability",
+   "component": "Windows CNG Key Isolation Service",
+   "severity": "Critical",
+   "impact": "Elevation of Privilege",
+   "baseScore": "8.8",
+   "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H/E:U/RL:O/RC:C",
+   "exploited": "No",
+   "publiclyDisclosed": "No",
+   "exploitability": "Exploitation Less Likely",
+   "cwe": [
+    "CWE-822: Untrusted Pointer Dereference"
+   ],
+   "issuingCna": "Microsoft",
+   "kev": null
+  },
+  {
+   "cve": "CVE-2026-129209",
+   "title": "Microsoft Office Excel Remote Code Execution Vulnerability",
+   "component": "Microsoft Office Excel",
+   "severity": "Critical",
+   "impact": "Remote Code Execution",
+   "baseScore": "8.8",
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C",
+   "exploited": "No",
+   "publiclyDisclosed": "No",
+   "exploitability": "Exploitation Less Likely",
+   "cwe": [
+    "CWE-416: Use After Free"
+   ],
+   "issuingCna": "Microsoft",
+   "kev": null
+  },
+  {
+   "cve": "CVE-2026-129210",
+   "title": "Microsoft Office Excel Remote Code Execution Vulnerability",
+   "component": "Microsoft Office Excel",
+   "severity": "Critical",
+   "impact": "Remote Code Execution",
+   "baseScore": "8.8",
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C",
+   "exploited": "No",
+   "publiclyDisclosed": "No",
+   "exploitability": "Exploitation Less Likely",
+   "cwe": [
+    "CWE-125: Out-of-bounds Read"
+   ],
+   "issuingCna": "Microsoft",
+   "kev": null
+  },
+  {
+   "cve": "CVE-2026-129212",
+   "title": "Microsoft Office Excel Remote Code Execution Vulnerability",
+   "component": "Microsoft Office Excel",
+   "severity": "Critical",
+   "impact": "Remote Code Execution",
+   "baseScore": "8.8",
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C",
+   "exploited": "No",
+   "publiclyDisclosed": "No",
+   "exploitability": "Exploitation Less Likely",
+   "cwe": [
+    "CWE-416: Use After Free"
+   ],
+   "issuingCna": "Microsoft",
+   "kev": null
+  },
+  {
+   "cve": "CVE-2026-130183",
+   "title": "Microsoft Office Excel Remote Code Execution Vulnerability",
+   "component": "Microsoft Office Excel",
+   "severity": "Critical",
+   "impact": "Remote Code Execution",
+   "baseScore": "8.8",
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C",
+   "exploited": "No",
+   "publiclyDisclosed": "No",
+   "exploitability": "Exploitation Less Likely",
+   "cwe": [
+    "CWE-476: NULL Pointer Dereference"
+   ],
+   "issuingCna": "Microsoft",
+   "kev": null
+  },
+  {
+   "cve": "CVE-2026-130198",
+   "title": "Microsoft Office Excel Remote Code Execution Vulnerability",
+   "component": "Microsoft Office Excel",
+   "severity": "Critical",
+   "impact": "Remote Code Execution",
+   "baseScore": "8.8",
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C",
+   "exploited": "No",
+   "publiclyDisclosed": "No",
+   "exploitability": "Exploitation Less Likely",
+   "cwe": [
+    "CWE-822: Untrusted Pointer Dereference"
+   ],
+   "issuingCna": "Microsoft",
+   "kev": null
+  },
+  {
+   "cve": "CVE-2026-130228",
+   "title": "Microsoft Office PowerPoint Remote Code Execution Vulnerability",
+   "component": "Microsoft Office PowerPoint",
+   "severity": "Critical",
+   "impact": "Remote Code Execution",
+   "baseScore": "8.8",
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C",
+   "exploited": "No",
+   "publiclyDisclosed": "No",
+   "exploitability": "Exploitation Less Likely",
+   "cwe": [
+    "CWE-122: Heap-based Buffer Overflow"
+   ],
+   "issuingCna": "Microsoft",
+   "kev": null
+  },
+  {
+   "cve": "CVE-2026-133375",
+   "title": "Microsoft Office Excel Remote Code Execution Vulnerability",
+   "component": "Microsoft Office Excel",
+   "severity": "Critical",
+   "impact": "Remote Code Execution",
+   "baseScore": "8.8",
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C",
+   "exploited": "No",
+   "publiclyDisclosed": "No",
+   "exploitability": "Exploitation Less Likely",
+   "cwe": [
+    "CWE-122: Heap-based Buffer Overflow"
+   ],
+   "issuingCna": "Microsoft",
+   "kev": null
+  },
+  {
+   "cve": "CVE-2026-141661",
+   "title": "Microsoft Office Visio Remote Code Execution Vulnerability",
+   "component": "Microsoft Office Visio",
+   "severity": "Critical",
+   "impact": "Remote Code Execution",
+   "baseScore": "8.8",
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C",
+   "exploited": "No",
+   "publiclyDisclosed": "No",
+   "exploitability": "Exploitation Less Likely",
+   "cwe": [
+    "CWE-787: Out-of-bounds Write"
+   ],
+   "issuingCna": "Microsoft",
+   "kev": null
+  },
+  {
+   "cve": "CVE-2026-141670",
+   "title": "Windows Imaging Component Remote Code Execution Vulnerability",
+   "component": "Windows Imaging Component",
+   "severity": "Critical",
+   "impact": "Remote Code Execution",
+   "baseScore": "8.8",
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C",
+   "exploited": "No",
+   "publiclyDisclosed": "No",
+   "exploitability": "Exploitation Less Likely",
+   "cwe": [
+    "CWE-122: Heap-based Buffer Overflow"
+   ],
+   "issuingCna": "Microsoft",
+   "kev": null
+  },
+  {
+   "cve": "CVE-2026-141671",
+   "title": "Windows Text Shaping Remote Code Execution Vulnerability",
+   "component": "Windows Text Shaping",
+   "severity": "Critical",
+   "impact": "Remote Code Execution",
+   "baseScore": "8.8",
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C",
+   "exploited": "No",
+   "publiclyDisclosed": "No",
+   "exploitability": "Exploitation Less Likely",
+   "cwe": [
+    "CWE-190: Integer Overflow or Wraparound"
+   ],
+   "issuingCna": "Microsoft",
+   "kev": null
+  },
+  {
+   "cve": "CVE-2026-142730",
+   "title": "Microsoft Windows Codecs Library Remote Code Execution Vulnerability",
+   "component": "Microsoft Windows Codecs Library",
+   "severity": "Critical",
+   "impact": "Remote Code Execution",
+   "baseScore": "8.8",
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C",
+   "exploited": "No",
+   "publiclyDisclosed": "No",
+   "exploitability": "Exploitation Less Likely",
+   "cwe": [
+    "CWE-122: Heap-based Buffer Overflow"
+   ],
+   "issuingCna": "Microsoft",
+   "kev": null
+  },
+  {
+   "cve": "CVE-2026-116711",
+   "title": "Windows Hyper-V Remote Code Execution Vulnerability",
+   "component": "Windows Hyper-V",
+   "severity": "Critical",
+   "impact": "Remote Code Execution",
+   "baseScore": "8.2",
+   "vector": "CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H/E:U/RL:O/RC:C",
+   "exploited": "No",
+   "publiclyDisclosed": "No",
+   "exploitability": "Exploitation Less Likely",
+   "cwe": [
+    "CWE-416: Use After Free"
+   ],
+   "issuingCna": "Microsoft",
+   "kev": null
+  },
+  {
+   "cve": "CVE-2026-118281",
+   "title": "Windows Hyper-V Elevation of Privilege Vulnerability",
+   "component": "Windows Hyper-V",
+   "severity": "Critical",
+   "impact": "Elevation of Privilege",
+   "baseScore": "8.2",
+   "vector": "CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H/E:U/RL:O/RC:C",
+   "exploited": "No",
+   "publiclyDisclosed": "No",
+   "exploitability": "Exploitation Less Likely",
+   "cwe": [
+    "CWE-130: Improper Handling of Length Parameter Inconsistency"
+   ],
+   "issuingCna": "Microsoft",
+   "kev": null
+  },
+  {
+   "cve": "CVE-2026-119973",
+   "title": "Windows Hyper-V Remote Code Execution Vulnerability",
+   "component": "Windows Hyper-V",
+   "severity": "Critical",
+   "impact": "Remote Code Execution",
+   "baseScore": "8.2",
+   "vector": "CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H/E:U/RL:O/RC:C",
+   "exploited": "No",
+   "publiclyDisclosed": "No",
+   "exploitability": "Exploitation Less Likely",
+   "cwe": [
+    "CWE-416: Use After Free"
+   ],
+   "issuingCna": "Microsoft",
+   "kev": null
+  },
+  {
+   "cve": "CVE-2026-122215",
+   "title": "Windows Cryptographic Services Remote Code Execution Vulnerability",
+   "component": "Windows Cryptographic Services",
+   "severity": "Critical",
+   "impact": "Remote Code Execution",
+   "baseScore": "8.2",
+   "vector": "CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H/E:U/RL:O/RC:C",
+   "exploited": "No",
+   "publiclyDisclosed": "No",
+   "exploitability": "Exploitation More Likely",
+   "cwe": [
+    "CWE-415: Double Free"
+   ],
+   "issuingCna": "Microsoft",
+   "kev": null
+  },
+  {
+   "cve": "CVE-2026-145330",
+   "title": "Windows Hyper-V Elevation of Privilege Vulnerability",
+   "component": "Windows Hyper-V",
+   "severity": "Critical",
+   "impact": "Elevation of Privilege",
+   "baseScore": "8.2",
+   "vector": "CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H/E:U/RL:O/RC:C",
+   "exploited": "No",
+   "publiclyDisclosed": "No",
+   "exploitability": "Exploitation Less Likely",
+   "cwe": [
+    "CWE-416: Use After Free"
+   ],
+   "issuingCna": "Microsoft",
+   "kev": null
+  },
+  {
+   "cve": "CVE-2026-122199",
+   "title": "Windows Routing and Remote Access Service (RRAS) Remote Code Execution Vulnerability",
+   "component": "Windows Routing and Remote Access Service (RRAS)",
+   "severity": "Critical",
+   "impact": "Remote Code Execution",
+   "baseScore": "8.1",
+   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C",
+   "exploited": "No",
+   "publiclyDisclosed": "No",
+   "exploitability": "Exploitation Less Likely",
+   "cwe": [
+    "CWE-416: Use After Free"
+   ],
+   "issuingCna": "Microsoft",
+   "kev": null
+  },
+  {
+   "cve": "CVE-2026-122206",
+   "title": "Windows DNS Remote Code Execution Vulnerability",
+   "component": "Windows DNS",
+   "severity": "Critical",
+   "impact": "Remote Code Execution",
+   "baseScore": "8.1",
+   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C",
+   "exploited": "No",
+   "publiclyDisclosed": "No",
+   "exploitability": "Exploitation Less Likely",
+   "cwe": [
+    "CWE-416: Use After Free"
+   ],
+   "issuingCna": "Microsoft",
+   "kev": null
+  },
+  {
+   "cve": "CVE-2026-122217",
+   "title": "Windows Hyper-V Elevation of Privilege Vulnerability",
+   "component": "Windows Hyper-V",
+   "severity": "Critical",
+   "impact": "Elevation of Privilege",
+   "baseScore": "8.1",
+   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C",
+   "exploited": "No",
+   "publiclyDisclosed": "No",
+   "exploitability": "Exploitation Less Likely",
+   "cwe": [
+    "CWE-908: Use of Uninitialized Resource"
+   ],
+   "issuingCna": "Microsoft",
+   "kev": null
+  },
+  {
+   "cve": "CVE-2026-122275",
+   "title": "Windows Hyper-V Elevation of Privilege Vulnerability",
+   "component": "Windows Hyper-V",
+   "severity": "Critical",
+   "impact": "Elevation of Privilege",
+   "baseScore": "8.1",
+   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C",
+   "exploited": "No",
+   "publiclyDisclosed": "No",
+   "exploitability": "Exploitation Less Likely",
+   "cwe": [
+    "CWE-122: Heap-based Buffer Overflow"
+   ],
+   "issuingCna": "Microsoft",
+   "kev": null
+  },
+  {
+   "cve": "CVE-2026-122277",
+   "title": "Windows Hyper-V Remote Code Execution Vulnerability",
+   "component": "Windows Hyper-V",
+   "severity": "Critical",
+   "impact": "Remote Code Execution",
+   "baseScore": "8.1",
+   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C",
+   "exploited": "No",
+   "publiclyDisclosed": "No",
+   "exploitability": "Exploitation Less Likely",
+   "cwe": [
+    "CWE-416: Use After Free"
+   ],
+   "issuingCna": "Microsoft",
+   "kev": null
+  },
+  {
+   "cve": "CVE-2026-124096",
+   "title": "Microsoft Windows Search Component Remote Code Execution Vulnerability",
+   "component": "Microsoft Windows Search Component",
+   "severity": "Critical",
+   "impact": "Remote Code Execution",
+   "baseScore": "8.1",
+   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C",
+   "exploited": "No",
+   "publiclyDisclosed": "No",
+   "exploitability": "Exploitation Less Likely",
+   "cwe": [
+    "CWE-122: Heap-based Buffer Overflow"
+   ],
+   "issuingCna": "Microsoft",
+   "kev": null
+  },
+  {
+   "cve": "CVE-2026-125602",
+   "title": "Windows Routing and Remote Access Service (RRAS) Remote Code Execution Vulnerability",
+   "component": "Windows Routing and Remote Access Service (RRAS)",
+   "severity": "Critical",
+   "impact": "Remote Code Execution",
+   "baseScore": "8.1",
+   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C",
+   "exploited": "No",
+   "publiclyDisclosed": "No",
+   "exploitability": "Exploitation Less Likely",
+   "cwe": [
+    "CWE-416: Use After Free"
+   ],
+   "issuingCna": "Microsoft",
+   "kev": null
+  },
+  {
+   "cve": "CVE-2026-129192",
+   "title": "Line Printer Daemon Service (LPD) Remote Code Execution Vulnerability",
+   "component": "Line Printer Daemon Service (LPD)",
+   "severity": "Critical",
+   "impact": "Remote Code Execution",
+   "baseScore": "8.1",
+   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C",
+   "exploited": "No",
+   "publiclyDisclosed": "No",
+   "exploitability": "Exploitation Less Likely",
+   "cwe": [
+    "CWE-122: Heap-based Buffer Overflow"
+   ],
+   "issuingCna": "Microsoft",
+   "kev": null
+  },
+  {
+   "cve": "CVE-2026-129213",
+   "title": "Microsoft Office Visio Remote Code Execution Vulnerability",
+   "component": "Microsoft Office Visio",
+   "severity": "Critical",
+   "impact": "Remote Code Execution",
+   "baseScore": "8.1",
+   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C",
+   "exploited": "No",
+   "publiclyDisclosed": "No",
+   "exploitability": "Exploitation Less Likely",
+   "cwe": [
+    "CWE-125: Out-of-bounds Read"
+   ],
+   "issuingCna": "Microsoft",
+   "kev": null
+  },
+  {
+   "cve": "CVE-2026-130273",
+   "title": "Microsoft Office Outlook Remote Code Execution Vulnerability",
+   "component": "Microsoft Office Outlook",
+   "severity": "Critical",
+   "impact": "Remote Code Execution",
+   "baseScore": "8.1",
+   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C",
+   "exploited": "No",
+   "publiclyDisclosed": "No",
+   "exploitability": "Exploitation Less Likely",
+   "cwe": [
+    "CWE-122: Heap-based Buffer Overflow"
+   ],
+   "issuingCna": "Microsoft",
+   "kev": null
+  },
+  {
+   "cve": "CVE-2026-132572",
+   "title": "Microsoft Exchange Server Remote Code Execution Vulnerability",
+   "component": "Microsoft Exchange Server",
+   "severity": "Critical",
+   "impact": "Remote Code Execution",
+   "baseScore": "8.1",
+   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C",
+   "exploited": "No",
+   "publiclyDisclosed": "No",
+   "exploitability": "Exploitation Less Likely",
+   "cwe": [
+    "CWE-416: Use After Free"
+   ],
+   "issuingCna": "Microsoft",
+   "kev": null
+  },
+  {
+   "cve": "CVE-2026-139922",
+   "title": "Microsoft QUIC Remote Code Execution Vulnerability",
+   "component": "Microsoft QUIC",
+   "severity": "Critical",
+   "impact": "Remote Code Execution",
+   "baseScore": "8.1",
+   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C",
+   "exploited": "No",
+   "publiclyDisclosed": "No",
+   "exploitability": "Exploitation Less Likely",
+   "cwe": [
+    "CWE-416: Use After Free"
+   ],
+   "issuingCna": "Microsoft",
+   "kev": null
+  },
+  {
+   "cve": "CVE-2026-142747",
+   "title": "Windows DNS Remote Code Execution Vulnerability",
+   "component": "Windows DNS",
+   "severity": "Critical",
+   "impact": "Remote Code Execution",
+   "baseScore": "8.1",
+   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C",
+   "exploited": "No",
+   "publiclyDisclosed": "No",
+   "exploitability": "Exploitation Less Likely",
+   "cwe": [
+    "CWE-416: Use After Free"
+   ],
+   "issuingCna": "Microsoft",
+   "kev": null
+  },
+  {
+   "cve": "CVE-2026-144368",
+   "title": "Windows Hyper-V Elevation of Privilege Vulnerability",
+   "component": "Windows Hyper-V",
+   "severity": "Critical",
+   "impact": "Elevation of Privilege",
+   "baseScore": "8.0",
+   "vector": "CVSS:3.1/AV:N/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:H/E:U/RL:O/RC:C",
+   "exploited": "No",
+   "publiclyDisclosed": "No",
+   "exploitability": "Exploitation More Likely",
+   "cwe": [
+    "CWE-416: Use After Free"
+   ],
+   "issuingCna": "Microsoft",
+   "kev": null
+  },
+  {
+   "cve": "CVE-2026-144369",
+   "title": "Windows Hyper-V Elevation of Privilege Vulnerability",
+   "component": "Windows Hyper-V",
+   "severity": "Critical",
+   "impact": "Elevation of Privilege",
+   "baseScore": "8.0",
+   "vector": "CVSS:3.1/AV:N/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:H/E:U/RL:O/RC:C",
+   "exploited": "No",
+   "publiclyDisclosed": "No",
+   "exploitability": "Exploitation Less Likely",
+   "cwe": [
+    "CWE-416: Use After Free"
+   ],
+   "issuingCna": "Microsoft",
+   "kev": null
+  },
+  {
+   "cve": "CVE-2026-122201",
+   "title": "Windows Hyper-V Elevation of Privilege Vulnerability",
+   "component": "Windows Hyper-V",
+   "severity": "Critical",
+   "impact": "Elevation of Privilege",
+   "baseScore": "7.8",
+   "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:H/E:U/RL:O/RC:C",
+   "exploited": "No",
+   "publiclyDisclosed": "No",
+   "exploitability": "Exploitation Less Likely",
+   "cwe": [
+    "CWE-416: Use After Free"
+   ],
+   "issuingCna": "Microsoft",
+   "kev": null
+  },
+  {
+   "cve": "CVE-2026-122804",
+   "title": "Microsoft Office Visio Remote Code Execution Vulnerability",
+   "component": "Microsoft Office Visio",
+   "severity": "Critical",
+   "impact": "Remote Code Execution",
+   "baseScore": "7.8",
+   "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C",
+   "exploited": "No",
+   "publiclyDisclosed": "No",
+   "exploitability": "Exploitation Less Likely",
+   "cwe": [
+    "CWE-121: Stack-based Buffer Overflow"
+   ],
+   "issuingCna": "Microsoft",
+   "kev": null
+  },
+  {
+   "cve": "CVE-2026-128287",
+   "title": "Windows SymCrypt Elevation of Privilege Vulnerability",
+   "component": "Windows SymCrypt",
+   "severity": "Critical",
+   "impact": "Elevation of Privilege",
+   "baseScore": "7.8",
+   "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:H/E:U/RL:O/RC:C",
+   "exploited": "No",
+   "publiclyDisclosed": "No",
+   "exploitability": "Exploitation Less Likely",
+   "cwe": [
+    "CWE-122: Heap-based Buffer Overflow"
+   ],
+   "issuingCna": "Microsoft",
+   "kev": null
+  },
+  {
+   "cve": "CVE-2026-130134",
+   "title": "Microsoft Office Visio Remote Code Execution Vulnerability",
+   "component": "Microsoft Office Visio",
+   "severity": "Critical",
+   "impact": "Remote Code Execution",
+   "baseScore": "7.8",
+   "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C",
+   "exploited": "No",
+   "publiclyDisclosed": "No",
+   "exploitability": "Exploitation More Likely",
+   "cwe": [
+    "CWE-704: Incorrect Type Conversion or Cast"
+   ],
+   "issuingCna": "Microsoft",
+   "kev": null
+  },
+  {
+   "cve": "CVE-2026-130217",
+   "title": "Microsoft Office Excel Remote Code Execution Vulnerability",
+   "component": "Microsoft Office Excel",
+   "severity": "Critical",
+   "impact": "Remote Code Execution",
+   "baseScore": "7.8",
+   "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C",
+   "exploited": "No",
+   "publiclyDisclosed": "No",
+   "exploitability": "Exploitation Less Likely",
+   "cwe": [
+    "CWE-416: Use After Free"
+   ],
+   "issuingCna": "Microsoft",
+   "kev": null
+  },
+  {
+   "cve": "CVE-2026-135327",
+   "title": "Windows Hyper-V Elevation of Privilege Vulnerability",
+   "component": "Windows Hyper-V",
+   "severity": "Critical",
+   "impact": "Elevation of Privilege",
+   "baseScore": "7.8",
+   "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:H/E:U/RL:O/RC:C",
+   "exploited": "No",
+   "publiclyDisclosed": "No",
+   "exploitability": "Exploitation Less Likely",
+   "cwe": [
+    "CWE-416: Use After Free"
+   ],
+   "issuingCna": "Microsoft",
+   "kev": null
+  },
+  {
+   "cve": "CVE-2026-128282",
+   "title": "Windows Hyper-V Remote Code Execution Vulnerability",
+   "component": "Windows Hyper-V",
+   "severity": "Critical",
+   "impact": "Remote Code Execution",
+   "baseScore": "7.7",
+   "vector": "CVSS:3.1/AV:L/AC:L/PR:H/UI:R/S:C/C:H/I:H/A:H/E:U/RL:O/RC:C",
+   "exploited": "No",
+   "publiclyDisclosed": "No",
+   "exploitability": "Exploitation Less Likely",
+   "cwe": [
+    "CWE-416: Use After Free"
+   ],
+   "issuingCna": "Microsoft",
+   "kev": null
+  },
+  {
+   "cve": "CVE-2026-130298",
+   "title": "Windows Network Address Translation (NAT) Elevation of Privilege Vulnerability",
+   "component": "Windows Network Address Translation (NAT)",
+   "severity": "Critical",
+   "impact": "Elevation of Privilege",
+   "baseScore": "7.6",
+   "vector": "CVSS:3.1/AV:A/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:H/E:U/RL:O/RC:C",
+   "exploited": "No",
+   "publiclyDisclosed": "No",
+   "exploitability": "Exploitation Less Likely",
+   "cwe": [
+    "CWE-416: Use After Free"
+   ],
+   "issuingCna": "Microsoft",
+   "kev": null
+  },
+  {
+   "cve": "CVE-2026-116709",
+   "title": "Windows Hyper-V Remote Code Execution Vulnerability",
+   "component": "Windows Hyper-V",
+   "severity": "Critical",
+   "impact": "Remote Code Execution",
+   "baseScore": "7.5",
+   "vector": "CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:H/E:U/RL:O/RC:C",
+   "exploited": "No",
+   "publiclyDisclosed": "No",
+   "exploitability": "Exploitation More Likely",
+   "cwe": [
+    "CWE-416: Use After Free"
+   ],
+   "issuingCna": "Microsoft",
+   "kev": null
+  },
+  {
+   "cve": "CVE-2026-118121",
+   "title": "Windows Hyper-V Elevation of Privilege Vulnerability",
+   "component": "Windows Hyper-V",
+   "severity": "Critical",
+   "impact": "Elevation of Privilege",
+   "baseScore": "7.5",
+   "vector": "CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:H/E:U/RL:O/RC:C",
+   "exploited": "No",
+   "publiclyDisclosed": "No",
+   "exploitability": "Exploitation Less Likely",
+   "cwe": [
+    "CWE-416: Use After Free"
+   ],
+   "issuingCna": "Microsoft",
+   "kev": null
+  },
+  {
+   "cve": "CVE-2026-118284",
+   "title": "Windows Hyper-V Remote Code Execution Vulnerability",
+   "component": "Windows Hyper-V",
+   "severity": "Critical",
+   "impact": "Remote Code Execution",
+   "baseScore": "7.5",
+   "vector": "CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:H/E:U/RL:O/RC:C",
+   "exploited": "No",
+   "publiclyDisclosed": "No",
+   "exploitability": "Exploitation More Likely",
+   "cwe": [
+    "CWE-416: Use After Free"
+   ],
+   "issuingCna": "Microsoft",
+   "kev": null
+  },
+  {
+   "cve": "CVE-2026-122200",
+   "title": "Windows Hyper-V Remote Code Execution Vulnerability",
+   "component": "Windows Hyper-V",
+   "severity": "Critical",
+   "impact": "Remote Code Execution",
+   "baseScore": "7.5",
+   "vector": "CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:H/E:U/RL:O/RC:C",
+   "exploited": "No",
+   "publiclyDisclosed": "No",
+   "exploitability": "Exploitation More Likely",
+   "cwe": [
+    "CWE-122: Heap-based Buffer Overflow"
+   ],
+   "issuingCna": "Microsoft",
+   "kev": null
+  },
+  {
+   "cve": "CVE-2026-122202",
+   "title": "Windows Local Security Authority (LSA) Remote Code Execution Vulnerability",
+   "component": "Windows Local Security Authority (LSA)",
+   "severity": "Critical",
+   "impact": "Remote Code Execution",
+   "baseScore": "7.5",
+   "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C",
+   "exploited": "No",
+   "publiclyDisclosed": "No",
+   "exploitability": "Exploitation Less Likely",
+   "cwe": [
+    "CWE-416: Use After Free"
+   ],
+   "issuingCna": "Microsoft",
+   "kev": null
+  },
+  {
+   "cve": "CVE-2026-122203",
+   "title": "Windows Hyper-V Remote Code Execution Vulnerability",
+   "component": "Windows Hyper-V",
+   "severity": "Critical",
+   "impact": "Remote Code Execution",
+   "baseScore": "7.5",
+   "vector": "CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:H/E:U/RL:O/RC:C",
+   "exploited": "No",
+   "publiclyDisclosed": "No",
+   "exploitability": "Exploitation More Likely",
+   "cwe": [
+    "CWE-416: Use After Free"
+   ],
+   "issuingCna": "Microsoft",
+   "kev": null
+  },
+  {
+   "cve": "CVE-2026-122209",
+   "title": "Windows Hyper-V Remote Code Execution Vulnerability",
+   "component": "Windows Hyper-V",
+   "severity": "Critical",
+   "impact": "Remote Code Execution",
+   "baseScore": "7.5",
+   "vector": "CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:H/E:U/RL:O/RC:C",
+   "exploited": "No",
+   "publiclyDisclosed": "No",
+   "exploitability": "Exploitation More Likely",
+   "cwe": [
+    "CWE-763: Release of Invalid Pointer or Reference"
+   ],
+   "issuingCna": "Microsoft",
+   "kev": null
+  },
+  {
+   "cve": "CVE-2026-122212",
+   "title": "Windows Hyper-V Remote Code Execution Vulnerability",
+   "component": "Windows Hyper-V",
+   "severity": "Critical",
+   "impact": "Remote Code Execution",
+   "baseScore": "7.5",
+   "vector": "CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:H/E:U/RL:O/RC:C",
+   "exploited": "No",
+   "publiclyDisclosed": "No",
+   "exploitability": "Exploitation Less Likely",
+   "cwe": [
+    "CWE-416: Use After Free"
+   ],
+   "issuingCna": "Microsoft",
+   "kev": null
+  },
+  {
+   "cve": "CVE-2026-122213",
+   "title": "Windows App Client for Windows Desktop Remote Code Execution Vulnerability",
+   "component": "Windows Remote Desktop",
+   "severity": "Critical",
+   "impact": "Remote Code Execution",
+   "baseScore": "7.5",
+   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C",
+   "exploited": "No",
+   "publiclyDisclosed": "No",
+   "exploitability": "Exploitation Less Likely",
+   "cwe": [
+    "CWE-416: Use After Free"
+   ],
+   "issuingCna": "Microsoft",
+   "kev": null
+  },
+  {
+   "cve": "CVE-2026-122214",
+   "title": "Windows Hyper-V Remote Code Execution Vulnerability",
+   "component": "Windows Hyper-V",
+   "severity": "Critical",
+   "impact": "Remote Code Execution",
+   "baseScore": "7.5",
+   "vector": "CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:H/E:U/RL:O/RC:C",
+   "exploited": "No",
+   "publiclyDisclosed": "No",
+   "exploitability": "Exploitation Less Likely",
+   "cwe": [
+    "CWE-122: Heap-based Buffer Overflow"
+   ],
+   "issuingCna": "Microsoft",
+   "kev": null
+  },
+  {
+   "cve": "CVE-2026-122216",
+   "title": "Windows Hyper-V Elevation of Privilege Vulnerability",
+   "component": "Windows Hyper-V",
+   "severity": "Critical",
+   "impact": "Elevation of Privilege",
+   "baseScore": "7.5",
+   "vector": "CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:H/E:U/RL:O/RC:C",
+   "exploited": "No",
+   "publiclyDisclosed": "No",
+   "exploitability": "Exploitation Less Likely",
+   "cwe": [
+    "CWE-362: Concurrent Execution using Shared Resource with Improper Synchronization ('Race Condition')"
+   ],
+   "issuingCna": "Microsoft",
+   "kev": null
+  },
+  {
+   "cve": "CVE-2026-122218",
+   "title": "Windows Hyper-V Remote Code Execution Vulnerability",
+   "component": "Windows Hyper-V",
+   "severity": "Critical",
+   "impact": "Remote Code Execution",
+   "baseScore": "7.5",
+   "vector": "CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:H/E:U/RL:O/RC:C",
+   "exploited": "No",
+   "publiclyDisclosed": "No",
+   "exploitability": "Exploitation Less Likely",
+   "cwe": [
+    "CWE-416: Use After Free"
+   ],
+   "issuingCna": "Microsoft",
+   "kev": null
+  },
+  {
+   "cve": "CVE-2026-122219",
+   "title": "Windows GDI+ Remote Code Execution Vulnerability",
+   "component": "Windows GDI+",
+   "severity": "Critical",
+   "impact": "Remote Code Execution",
+   "baseScore": "7.5",
+   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C",
+   "exploited": "No",
+   "publiclyDisclosed": "No",
+   "exploitability": "Exploitation Less Likely",
+   "cwe": [
+    "CWE-122: Heap-based Buffer Overflow"
+   ],
+   "issuingCna": "Microsoft",
+   "kev": null
+  },
+  {
+   "cve": "CVE-2026-122273",
+   "title": "Windows App Client for Windows Desktop Remote Code Execution Vulnerability",
+   "component": "Windows Remote Desktop",
+   "severity": "Critical",
+   "impact": "Remote Code Execution",
+   "baseScore": "7.5",
+   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C",
+   "exploited": "No",
+   "publiclyDisclosed": "No",
+   "exploitability": "Exploitation More Likely",
+   "cwe": [
+    "CWE-416: Use After Free"
+   ],
+   "issuingCna": "Microsoft",
+   "kev": null
+  },
+  {
+   "cve": "CVE-2026-125601",
+   "title": "Windows Hyper-V Elevation of Privilege Vulnerability",
+   "component": "Windows Hyper-V",
+   "severity": "Critical",
+   "impact": "Elevation of Privilege",
+   "baseScore": "7.5",
+   "vector": "CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:H/E:U/RL:O/RC:C",
+   "exploited": "No",
+   "publiclyDisclosed": "No",
+   "exploitability": "Exploitation Less Likely",
+   "cwe": [
+    "CWE-416: Use After Free"
+   ],
+   "issuingCna": "Microsoft",
+   "kev": null
+  },
+  {
+   "cve": "CVE-2026-125604",
+   "title": "Windows DNS Server Remote Code Execution Vulnerability",
+   "component": "Role: DNS Server",
+   "severity": "Critical",
+   "impact": "Remote Code Execution",
+   "baseScore": "7.5",
+   "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C",
+   "exploited": "No",
+   "publiclyDisclosed": "No",
+   "exploitability": "Exploitation Less Likely",
+   "cwe": [
+    "CWE-362: Concurrent Execution using Shared Resource with Improper Synchronization ('Race Condition')"
+   ],
+   "issuingCna": "Microsoft",
+   "kev": null
+  },
+  {
+   "cve": "CVE-2026-125605",
+   "title": "Windows Hyper-V Remote Code Execution Vulnerability",
+   "component": "Windows Hyper-V",
+   "severity": "Critical",
+   "impact": "Remote Code Execution",
+   "baseScore": "7.5",
+   "vector": "CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:H/E:U/RL:O/RC:C",
+   "exploited": "No",
+   "publiclyDisclosed": "No",
+   "exploitability": "Exploitation Less Likely",
+   "cwe": [
+    "CWE-193: Off-by-one Error",
+    "CWE-122: Heap-based Buffer Overflow"
+   ],
+   "issuingCna": "Microsoft",
+   "kev": null
+  },
+  {
+   "cve": "CVE-2026-125610",
+   "title": "Windows Hyper-V Elevation of Privilege Vulnerability",
+   "component": "Windows Hyper-V",
+   "severity": "Critical",
+   "impact": "Elevation of Privilege",
+   "baseScore": "7.5",
+   "vector": "CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:H/E:U/RL:O/RC:C",
+   "exploited": "No",
+   "publiclyDisclosed": "No",
+   "exploitability": "Exploitation Less Likely",
+   "cwe": [
+    "CWE-416: Use After Free"
+   ],
+   "issuingCna": "Microsoft",
+   "kev": null
+  },
+  {
+   "cve": "CVE-2026-126507",
+   "title": "Windows Hyper-V Remote Code Execution Vulnerability",
+   "component": "Windows Hyper-V",
+   "severity": "Critical",
+   "impact": "Remote Code Execution",
+   "baseScore": "7.5",
+   "vector": "CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:H/E:U/RL:O/RC:C",
+   "exploited": "No",
+   "publiclyDisclosed": "No",
+   "exploitability": "Exploitation Less Likely",
+   "cwe": [
+    "CWE-362: Concurrent Execution using Shared Resource with Improper Synchronization ('Race Condition')",
+    "CWE-822: Untrusted Pointer Dereference"
+   ],
+   "issuingCna": "Microsoft",
+   "kev": null
+  },
+  {
+   "cve": "CVE-2026-126517",
+   "title": "Windows Hyper-V Elevation of Privilege Vulnerability",
+   "component": "Windows Hyper-V",
+   "severity": "Critical",
+   "impact": "Elevation of Privilege",
+   "baseScore": "7.5",
+   "vector": "CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:H/E:U/RL:O/RC:C",
+   "exploited": "No",
+   "publiclyDisclosed": "No",
+   "exploitability": "Exploitation Less Likely",
+   "cwe": [
+    "CWE-416: Use After Free"
+   ],
+   "issuingCna": "Microsoft",
+   "kev": null
+  },
+  {
+   "cve": "CVE-2026-126520",
+   "title": "Windows Hyper-V Remote Code Execution Vulnerability",
+   "component": "Windows Hyper-V",
+   "severity": "Critical",
+   "impact": "Remote Code Execution",
+   "baseScore": "7.5",
+   "vector": "CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:H/E:U/RL:O/RC:C",
+   "exploited": "No",
+   "publiclyDisclosed": "No",
+   "exploitability": "Exploitation Less Likely",
+   "cwe": [
+    "CWE-416: Use After Free"
+   ],
+   "issuingCna": "Microsoft",
+   "kev": null
+  },
+  {
+   "cve": "CVE-2026-128272",
+   "title": "Windows Hyper-V Elevation of Privilege Vulnerability",
+   "component": "Windows Hyper-V",
+   "severity": "Critical",
+   "impact": "Elevation of Privilege",
+   "baseScore": "7.5",
+   "vector": "CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:H/E:U/RL:O/RC:C",
+   "exploited": "No",
+   "publiclyDisclosed": "No",
+   "exploitability": "Exploitation More Likely",
+   "cwe": [
+    "CWE-416: Use After Free"
+   ],
+   "issuingCna": "Microsoft",
+   "kev": null
+  },
+  {
+   "cve": "CVE-2026-129196",
+   "title": "Windows App Client for Windows Desktop Remote Code Execution Vulnerability",
+   "component": "Remote Desktop Client",
+   "severity": "Critical",
+   "impact": "Remote Code Execution",
+   "baseScore": "7.5",
+   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C",
+   "exploited": "No",
+   "publiclyDisclosed": "No",
+   "exploitability": "Exploitation Less Likely",
+   "cwe": [
+    "CWE-122: Heap-based Buffer Overflow",
+    "CWE-191: Integer Underflow (Wrap or Wraparound)"
+   ],
+   "issuingCna": "Microsoft",
+   "kev": null
+  },
+  {
+   "cve": "CVE-2026-129197",
+   "title": "Windows Hyper-V Remote Code Execution Vulnerability",
+   "component": "Windows Hyper-V",
+   "severity": "Critical",
+   "impact": "Remote Code Execution",
+   "baseScore": "7.5",
+   "vector": "CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:H/E:U/RL:O/RC:C",
+   "exploited": "No",
+   "publiclyDisclosed": "No",
+   "exploitability": "Exploitation Less Likely",
+   "cwe": [
+    "CWE-416: Use After Free"
+   ],
+   "issuingCna": "Microsoft",
+   "kev": null
+  },
+  {
+   "cve": "CVE-2026-129198",
+   "title": "Windows Connected User Experiences and Telemetry Elevation of Privilege Vulnerability",
+   "component": "Windows Connected User Experiences and Telemetry",
+   "severity": "Critical",
+   "impact": "Elevation of Privilege",
+   "baseScore": "7.5",
+   "vector": "CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:H/E:U/RL:O/RC:C",
+   "exploited": "No",
+   "publiclyDisclosed": "No",
+   "exploitability": "Exploitation Less Likely",
+   "cwe": [
+    "CWE-416: Use After Free"
+   ],
+   "issuingCna": "Microsoft",
+   "kev": null
+  },
+  {
+   "cve": "CVE-2026-129199",
+   "title": "Windows Hyper-V Elevation of Privilege Vulnerability",
+   "component": "Windows Hyper-V",
+   "severity": "Critical",
+   "impact": "Elevation of Privilege",
+   "baseScore": "7.5",
+   "vector": "CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:H/E:U/RL:O/RC:C",
+   "exploited": "No",
+   "publiclyDisclosed": "No",
+   "exploitability": "Exploitation Less Likely",
+   "cwe": [
+    "CWE-416: Use After Free"
+   ],
+   "issuingCna": "Microsoft",
+   "kev": null
+  },
+  {
+   "cve": "CVE-2026-129208",
+   "title": "Microsoft Office Excel Remote Code Execution Vulnerability",
+   "component": "Microsoft Office Excel",
+   "severity": "Critical",
+   "impact": "Remote Code Execution",
+   "baseScore": "7.5",
+   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C",
+   "exploited": "No",
+   "publiclyDisclosed": "No",
+   "exploitability": "Exploitation Less Likely",
+   "cwe": [
+    "CWE-122: Heap-based Buffer Overflow"
+   ],
+   "issuingCna": "Microsoft",
+   "kev": null
+  },
+  {
+   "cve": "CVE-2026-130143",
+   "title": "Microsoft PowerPoint Remote Code Execution Vulnerability",
+   "component": "Microsoft Office PowerPoint",
+   "severity": "Critical",
+   "impact": "Remote Code Execution",
+   "baseScore": "7.5",
+   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C",
+   "exploited": "No",
+   "publiclyDisclosed": "No",
+   "exploitability": "Exploitation Less Likely",
+   "cwe": [
+    "CWE-416: Use After Free"
+   ],
+   "issuingCna": "Microsoft",
+   "kev": null
+  },
+  {
+   "cve": "CVE-2026-130146",
+   "title": "Microsoft Office Excel Remote Code Execution Vulnerability",
+   "component": "Microsoft Office Excel",
+   "severity": "Critical",
+   "impact": "Remote Code Execution",
+   "baseScore": "7.5",
+   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C",
+   "exploited": "No",
+   "publiclyDisclosed": "No",
+   "exploitability": "Exploitation Less Likely",
+   "cwe": [
+    "CWE-122: Heap-based Buffer Overflow"
+   ],
+   "issuingCna": "Microsoft",
+   "kev": null
+  },
+  {
+   "cve": "CVE-2026-130210",
+   "title": "Microsoft Office Excel Remote Code Execution Vulnerability",
+   "component": "Microsoft Office Excel",
+   "severity": "Critical",
+   "impact": "Remote Code Execution",
+   "baseScore": "7.5",
+   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C",
+   "exploited": "No",
+   "publiclyDisclosed": "No",
+   "exploitability": "Exploitation Less Likely",
+   "cwe": [
+    "CWE-122: Heap-based Buffer Overflow"
+   ],
+   "issuingCna": "Microsoft",
+   "kev": null
+  },
+  {
+   "cve": "CVE-2026-130297",
+   "title": "Windows TCP/IP Remote Code Execution Vulnerability",
+   "component": "Windows TCP/IP",
+   "severity": "Critical",
+   "impact": "Remote Code Execution",
+   "baseScore": "7.5",
+   "vector": "CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:H/E:U/RL:O/RC:C",
+   "exploited": "No",
+   "publiclyDisclosed": "No",
+   "exploitability": "Exploitation Less Likely",
+   "cwe": [
+    "CWE-122: Heap-based Buffer Overflow",
+    "CWE-843: Access of Resource Using Incompatible Type ('Type Confusion')"
+   ],
+   "issuingCna": "Microsoft",
+   "kev": null
+  },
+  {
+   "cve": "CVE-2026-142731",
+   "title": "DirectX Elevation of Privilege Vulnerability",
+   "component": "Windows DirectX",
+   "severity": "Critical",
+   "impact": "Elevation of Privilege",
+   "baseScore": "7.5",
+   "vector": "CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:H/E:U/RL:O/RC:C",
+   "exploited": "No",
+   "publiclyDisclosed": "No",
+   "exploitability": "Exploitation Less Likely",
+   "cwe": [
+    "CWE-416: Use After Free"
+   ],
+   "issuingCna": "Microsoft",
+   "kev": null
+  },
+  {
+   "cve": "CVE-2026-144367",
+   "title": "Windows Hyper-V Elevation of Privilege Vulnerability",
+   "component": "Windows Hyper-V",
+   "severity": "Critical",
+   "impact": "Elevation of Privilege",
+   "baseScore": "7.5",
+   "vector": "CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:H/E:U/RL:O/RC:C",
+   "exploited": "No",
+   "publiclyDisclosed": "No",
+   "exploitability": "Exploitation More Likely",
+   "cwe": [
+    "CWE-122: Heap-based Buffer Overflow"
+   ],
+   "issuingCna": "Microsoft",
+   "kev": null
+  },
+  {
+   "cve": "CVE-2026-144372",
+   "title": "Windows Hyper-V Remote Code Execution Vulnerability",
+   "component": "Windows Hyper-V",
+   "severity": "Critical",
+   "impact": "Remote Code Execution",
+   "baseScore": "7.5",
+   "vector": "CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:H/E:U/RL:O/RC:C",
+   "exploited": "No",
+   "publiclyDisclosed": "No",
+   "exploitability": "Exploitation Less Likely",
+   "cwe": [
+    "CWE-416: Use After Free"
+   ],
+   "issuingCna": "Microsoft",
+   "kev": null
+  },
+  {
+   "cve": "CVE-2026-145328",
+   "title": "Windows Secure Kernel Mode Elevation of Privilege Vulnerability",
+   "component": "Windows Secure Kernel Mode",
+   "severity": "Critical",
+   "impact": "Elevation of Privilege",
+   "baseScore": "7.5",
+   "vector": "CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:H/E:U/RL:O/RC:C",
+   "exploited": "No",
+   "publiclyDisclosed": "No",
+   "exploitability": "Exploitation Less Likely",
+   "cwe": [
+    "CWE-122: Heap-based Buffer Overflow"
+   ],
+   "issuingCna": "Microsoft",
+   "kev": null
+  },
+  {
+   "cve": "CVE-2026-116713",
+   "title": "Windows Hyper-V Elevation of Privilege Vulnerability",
+   "component": "Windows Hyper-V",
+   "severity": "Critical",
+   "impact": "Elevation of Privilege",
+   "baseScore": "7.2",
+   "vector": "CVSS:3.1/AV:L/AC:H/PR:H/UI:R/S:C/C:H/I:H/A:H/E:U/RL:O/RC:C",
+   "exploited": "No",
+   "publiclyDisclosed": "No",
+   "exploitability": "Exploitation Less Likely",
+   "cwe": [
+    "CWE-476: NULL Pointer Dereference"
+   ],
+   "issuingCna": "Microsoft",
+   "kev": null
+  },
+  {
+   "cve": "CVE-2026-125609",
+   "title": "Windows Hyper-V Remote Code Execution Vulnerability",
+   "component": "Windows Hyper-V",
+   "severity": "Critical",
+   "impact": "Remote Code Execution",
+   "baseScore": "7.2",
+   "vector": "CVSS:3.1/AV:L/AC:H/PR:H/UI:R/S:C/C:H/I:H/A:H/E:U/RL:O/RC:C",
+   "exploited": "No",
+   "publiclyDisclosed": "No",
+   "exploitability": "Exploitation Less Likely",
+   "cwe": [
+    "CWE-416: Use After Free"
+   ],
+   "issuingCna": "Microsoft",
+   "kev": null
+  },
+  {
+   "cve": "CVE-2026-45477",
+   "title": "Microsoft Identity manager (MIM) Remote Code Execution Vulnerability",
+   "component": "Microsoft Identity Manager (MIM)",
+   "severity": "Critical",
+   "impact": "Remote Code Execution",
+   "baseScore": "7.2",
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C",
+   "exploited": "No",
+   "publiclyDisclosed": "No",
+   "exploitability": "Exploitation Less Likely",
+   "cwe": [
+    "CWE-502: Deserialization of Untrusted Data"
+   ],
+   "issuingCna": "Microsoft",
+   "kev": null
+  },
+  {
+   "cve": "CVE-2026-122272",
+   "title": "Windows Hyper-V Remote Code Execution Vulnerability",
+   "component": "Windows Hyper-V",
+   "severity": "Critical",
+   "impact": "Remote Code Execution",
+   "baseScore": "7.0",
+   "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C",
+   "exploited": "No",
+   "publiclyDisclosed": "No",
+   "exploitability": "Exploitation More Likely",
+   "cwe": [
+    "CWE-362: Concurrent Execution using Shared Resource with Improper Synchronization ('Race Condition')",
+    "CWE-416: Use After Free"
+   ],
+   "issuingCna": "Microsoft",
+   "kev": null
+  },
+  {
+   "cve": "CVE-2026-125611",
+   "title": "Windows Hyper-V Elevation of Privilege Vulnerability",
+   "component": "Windows Hyper-V",
+   "severity": "Critical",
+   "impact": "Elevation of Privilege",
+   "baseScore": "7.0",
+   "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C",
+   "exploited": "No",
+   "publiclyDisclosed": "No",
+   "exploitability": "Exploitation More Likely",
+   "cwe": [
+    "CWE-416: Use After Free",
+    "CWE-822: Untrusted Pointer Dereference"
+   ],
+   "issuingCna": "Microsoft",
+   "kev": null
+  }
+ ],
+ "disclosed": [
+  "CVE-2026-105519",
+  "CVE-2026-135312",
+  "CVE-2026-20961"
+ ],
+ "exploited": [
+  "CVE-2026-105519",
+  "CVE-2026-139934",
+  "CVE-2026-142748",
+  "CVE-2026-145693"
+ ],
+ "carryover": [
+  {
+   "cve": "CVE-2026-124194",
+   "title": "Microsoft Outlook Spoofing Vulnerability",
+   "release": "2026-Nov",
+   "baseScore": "6.5",
+   "microsoft_exploited": "Yes",
+   "kev_added": "2026-11-10",
+   "kev_due": "2026-11-24",
+   "ransomware": "Unknown",
+   "cyber_essentials_due": "2026-11-24T16:00:00+00:00",
+   "overdue": true
+  }
+ ],
+ "flags": [
+  {
+   "cve": "CVE-2026-128315",
+   "flag": "title says 'Elevation of Privilege' but impact is 'Remote Code Execution'"
+  }
+ ],
+ "checks": {
+  "bands_disjoint": true,
+  "criticals_accounted": true,
+  "action_accounted": true,
+  "p4_breakdown_sums": true,
+  "split_sums": true,
+  "every_cve_is_microsoft_record": true
+ },
+ "ok": true,
+ "generated": "2026-12-15T14:40:32+00:00",
+ "kev_catalog": {
+  "version": "2026.12.11",
+  "released": "2026-12-11T20:18:40.5654Z"
+ },
+ "previous_release": "2026-11-10T18:00:00+00:00"
+}
